@@ -1,0 +1,2 @@
+cp: -r not specified; omitting directory 'test.plots'
+rm: cannot remove 'test.plots': Is a directory

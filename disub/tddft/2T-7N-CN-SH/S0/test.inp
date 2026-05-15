@@ -1,0 +1,22 @@
+$molecule
+ READ 2T-7N-CN-SH.xyz 
+$end
+
+$rem
+   UNRESTRICTED      false
+   jobtype sp
+   METHOD            cam-b3lyp
+   DFT_D             D3_ZERO
+   BASIS             cc-pVDZ
+   cis_n_roots = 6
+   cis_singlets = true
+   cis_triplets = true
+   rpa = false
+   state_analysis = true
+   POP_MULLIKEN = −1 
+   CIS_MULLIKEN = true
+   CIS_AMPL_ANAL = true
+   WFA_LEVEL = 4
+   molden_format = true
+   nto_pairs = 3
+$end

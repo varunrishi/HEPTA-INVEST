@@ -1,0 +1,2131 @@
+
+Running Job 1 of 1 test.inp
+qchem test.inp_545612.0 /scratch/vkrishi/757135/NTO_all/ 0
+/opt/qchem/5.4.2/exe/qcprog.exe_s test.inp_545612.0 /scratch/vkrishi/757135/NTO_all/
+                  Welcome to Q-Chem
+     A Quantum Leap Into The Future Of Chemistry
+
+
+ Q-Chem 5.4, Q-Chem, Inc., Pleasanton, CA (2021)
+
+ E. Epifanovsky,  A. T. B. Gilbert,  Xintian Feng,  Joonho Lee,  Yuezhi Mao,  
+ N. Mardirossian,  P. Pokhilko,  A. White,  M. Wormit,  M. P. Coons,  
+ A. L. Dempwolff,  Zhengting Gan,  D. Hait,  P. R. Horn,  L. D. Jacobson,  
+ I. Kaliman,  J. Kussmann,  A. W. Lange,  Ka Un Lao,  D. S. Levine,  Jie Liu,  
+ S. C. McKenzie,  A. F. Morrison,  K. Nanda,  F. Plasser,  D. R. Rehn,  
+ M. L. Vidal,  Zhi-Qiang You,  Ying Zhu,  B. Alam,  B. Albrecht,  
+ A. Aldossary,  E. Alguire,  J. H. Andersen,  D. Barton,  K. Begam,  A. Behn,  
+ Y. A. Bernard,  E. J. Berquist,  H. Burton,  A. Carreras,  K. Carter-Fenk,  
+ Romit Chakraborty,  A. D. Chien,  K. D. Closser,  V. Cofer-Shabica,  
+ S. Dasgupta,  Jia Deng,  M. de Wergifosse,  M. Diedenhofen,  Hainam Do,  
+ S. Ehlert,  Po-Tung Fang,  S. Fatehi,  Qingguo Feng,  T. Friedhoff,  
+ J. Gayvert,  Qinghui Ge,  G. Gidofalvi,  M. Goldey,  J. Gomes,  
+ C. Gonzalez-Espinoza,  S. Gulania,  A. Gunina,  M. W. D. Hanson-Heine,  
+ P. H. P. Harbach,  A. W. Hauser,  M. F. Herbst,  M. Hernandez Vera,  
+ M. Hodecker,  Z. C. Holden,  S. Houck,  Xunkun Huang,  Kerwin Hui,  
+ B. C. Huynh,  M. Ivanov,  Hyunjun Ji,  Hanjie Jiang,  B. Kaduk,  S. Kaehler,  
+ K. Khistyaev,  Jaehoon Kim,  P. Klunzinger,  Z. Koczor-Benda,  
+ Joong Hoon Koh,  D. Kosenkov,  L. Koulias,  T. Kowalczyk,  C. M. Krauter,  
+ K. Kue,  A. Kunitsa,  T. Kus,  A. Landau,  K. V. Lawler,  D. Lefrancois,  
+ S. Lehtola,  Rain Li,  Yi-Pei Li,  Jiashu Liang,  M. Liebenthal,  
+ Hung-Hsuan Lin,  You-Sheng Lin,  Fenglai Liu,  Kuan-Yu Liu,  
+ M. Loipersberger,  A. Luenser,  A. Manjanath,  P. Manohar,  E. Mansoor,  
+ S. F. Manzer,  Shan-Ping Mao,  A. V. Marenich,  T. Markovich,  S. Mason,  
+ S. A. Maurer,  P. F. McLaughlin,  M. F. S. J. Menger,  J.-M. Mewes,  
+ S. A. Mewes,  P. Morgante,  J. W. Mullinax,  K. J. Oosterbaan,  G. Paran,  
+ Alexander C. Paul,  Suranjan K. Paul,  F. Pavosevic,  Zheng Pei,  S. Prager,  
+ E. I. Proynov,  E. Ramos,  B. Rana,  A. E. Rask,  A. Rettig,  R. M. Richard,  
+ F. Rob,  E. Rossomme,  T. Scheele,  M. Scheurer,  M. Schneider,  
+ N. Sergueev,  S. M. Sharada,  W. Skomorowski,  D. W. Small,  C. J. Stein,  
+ Yu-Chuan Su,  E. J. Sundstrom,  Zhen Tao,  J. Thirman,  T. Tsuchimochi,  
+ N. M. Tubman,  S. P. Veccham,  O. Vydrov,  J. Wenzel,  J. Witte,  A. Yamada,  
+ Kun Yao,  S. Yeganeh,  S. R. Yost,  A. Zech,  Igor Ying Zhang,  Xing Zhang,  
+ Yu Zhang,  D. Zuev,  A. Aspuru-Guzik,  A. T. Bell,  N. A. Besley,  
+ K. B. Bravaya,  B. R. Brooks,  D. Casanova,  Jeng-Da Chai,  S. Coriani,  
+ C. J. Cramer,  A. E. DePrince, III,  R. A. DiStasio Jr.,  A. Dreuw,  
+ B. D. Dunietz,  T. R. Furlani,  W. A. Goddard III,  S. Grimme,  
+ S. Hammes-Schiffer,  T. Head-Gordon,  W. J. Hehre,  Chao-Ping Hsu,  
+ T.-C. Jagau,  Yousung Jung,  A. Klamt,  Jing Kong,  D. S. Lambrecht,  
+ WanZhen Liang,  N. J. Mayhall,  C. W. McCurdy,  J. B. Neaton,  T. Neudecker,  
+ C. Ochsenfeld,  J. A. Parkhill,  R. Peverati,  V. A. Rassolov,  Yihan Shao,  
+ L. V. Slipchenko,  R. P. Steele,  J. E. Subotnik,  A. J. W. Thom,  
+ A. Tkatchenko,  D. G. Truhlar,  T. Van Voorhis,  T. A. Wesolowski,  
+ K. B. Whaley,  H. L. Woodcock III,  P. M. Zimmerman,  S. Faraji,  
+ P. M. W. Gill,  M. Head-Gordon,  J. M. Herbert,  A. I. Krylov
+
+ Additional authors since Version 5.4.0: 
+ Chandrima Chakravarty,  L. Cunha,  R. Kang,  Yongbin Kim,  S. Kotaru,  
+ Shaozhi Li,  Xiangyuan Li,  F. Matz,  A. Molle,  V. Parravicini,  
+ Haisheng Ren,  Hengyuan Shen,  Yingli Su,  Hung-Yi Tsai,  C. Utku,  
+ Fang Wang,  Jeff Yang,  F. Zeller
+
+ Contributors to earlier versions of Q-Chem not listed above: 
+ R. D. Adamson,  B. Austin,  R. Baer,  J. Baker,  G. J. O. Beran,  
+ K. Brandhorst,  S. T. Brown,  E. F. C. Byrd,  Arup K. Chakraborty,  
+ G. K. L. Chan,  Chun-Min Chang,  Yunqing Chen,  C.-L. Cheng,  
+ Siu Hung Chien,  D. M. Chipman,  D. L. Crittenden,  H. Dachsel,  
+ R. J. Doerksen,  A. D. Dutoi,  R. G. Edgar,  J. Fosso-Tande,  
+ L. Fusti-Molnar,  D. Ghosh,  A. Ghysels,  A. Golubeva-Zadorozhnaya,  
+ J. Gonthier,  M. S. Gordon,  S. R. Gwaltney,  G. Hawkins,  J. E. Herr,  
+ A. Heyden,  S. Hirata,  E. G. Hohenstein,  G. Kedziora,  F. J. Keil,  
+ C. Kelley,  Jihan Kim,  R. A. King,  R. Z. Khaliullin,  P. P. Korambath,  
+ W. Kurlancheek,  A. Laurent,  A. M. Lee,  M. S. Lee,  S. V. Levchenko,  
+ Ching Yeh Lin,  D. Liotard,  E. Livshits,  R. C. Lochan,  I. Lotan,  
+ L. A. Martinez-Martinez,  P. E. Maslen,  N. Nair,  D. P. O'Neill,  
+ D. Neuhauser,  E. Neuscamman,  C. M. Oana,  R. Olivares-Amaya,  R. Olson,  
+ T. M. Perrine,  B. Peters,  P. A. Pieniazek,  A. Prociuk,  Y. M. Rhee,  
+ J. Ritchie,  M. A. Rohrdanz,  E. Rosta,  N. J. Russ,  H. F. Schaefer III,  
+ M. W. Schmidt,  N. E. Schultz,  S. Sharma,  N. Shenvi,  C. D. Sherrill,  
+ A. C. Simmonett,  A. Sodt,  T. Stein,  D. Stuck,  K. S. Thanthiriwatte,  
+ V. Vanovschi,  L. Vogt,  Tao Wang,  A. Warshel,  M. A. Watson,  
+ C. F. Williams,  Q. Wu,  X. Xu,  Jun Yang,  W. Zhang,  Yan Zhao
+
+   Please cite Q-Chem as follows:
+  "Software for the frontiers of quantum chemistry:
+   An overview of developments in the Q-Chem 5 package"
+   J. Chem. Phys. 155, 084801 (2021)
+   https://doi.org/10.1063/5.0055522 (open access)
+
+ Q-Chem 5.4.2 for Intel X86 EM64T Linux
+
+ Parts of Q-Chem use Armadillo 9.900.5 (Nocturnal Misbehaviour).
+ http://arma.sourceforge.net/
+
+ Q-Chem begins on Sat Nov 23 17:48:16 2024  
+
+ Host: 
+0
+
+     Scratch files written to /scratch/vkrishi/757135/NTO_all//
+ Dec1321 |scratch|qcdevops|jenkins|workspace|build_RNUM 8432   
+ Processing $rem in /opt/qchem/5.4.2/config/preferences:
+ Processing $rem in /home/vkrishi/.qchemrc:
+The previous job contains 0 fragments, simply inherited here
+
+ Checking the input file for inconsistencies... 	...done.
+
+--------------------------------------------------------------
+User input:
+--------------------------------------------------------------
+$molecule
+READ 2T-7N-NH2-NH2.xyz
+$end
+
+$rem
+UNRESTRICTED      false
+jobtype sp
+METHOD            cam-b3lyp
+DFT_D             D3_ZERO
+BASIS             cc-pVDZ
+cis_n_roots = 6
+cis_singlets = true
+cis_triplets = true
+rpa = false
+state_analysis = true
+POP_MULLIKEN = −1
+CIS_MULLIKEN = true
+CIS_AMPL_ANAL = true
+WFA_LEVEL = 4
+molden_format = true
+nto_pairs = 3
+$end
+--------------------------------------------------------------
+ Adding empirical dispersion correction 
+ ----------------------------------------------------------------
+ Doing -D3(0) with
+ s6  =   1.00000
+ s8  =   1.21700
+ rs6 =   1.37800
+ rs8 =   1.00000
+ -D3 energy without 3body term =     -0.0102933994 hartrees
+ ----------------------------------------------------------------
+             Standard Nuclear Orientation (Angstroms)
+    I     Atom           X                Y                Z
+ ----------------------------------------------------------------
+    1      N       2.3558628666    -0.3495814552     0.0000001306
+    2      C       2.2650414158     0.9931323214     0.0000001071
+    3      N       1.1523610180     1.7419995403    -0.0000003233
+    4      C      -0.0000001222     1.0913865904     0.0000000056
+    5      N      -0.0000000177    -0.3163607441    -0.0000000758
+    6      C       1.2169198966    -1.0131180102    -0.0000004360
+    7      N       1.1991381228    -2.3500500057     0.0000007857
+    8      C       0.0000000897    -2.9184724153     0.0000023053
+    9      C      -1.2169202575    -1.0131185550     0.0000004801
+   10      N      -1.1991387317    -2.3500495992     0.0000015758
+   11      N      -2.3558631300    -0.3495809636    -0.0000047344
+   12      C      -2.2650414185     0.9931320460    -0.0000172368
+   13      N      -1.1523606350     1.7419996789    -0.0000066518
+   14      N       3.4283699220     1.6590133635     0.0000028296
+   15      N      -3.4283692747     1.6590140203     0.0000111406
+   16      H      -3.4174693915     2.6689011035     0.0000221980
+   17      H      -4.2930986540     1.1370796859     0.0000247865
+   18      H       4.2930988532     1.1370783277     0.0000041851
+   19      H       3.4174709591     2.6689004943     0.0000029533
+   20      H      -0.0000003700    -4.0144383220     0.0000017855
+ ----------------------------------------------------------------
+ Molecular Point Group                 C1    NOp =  1
+ Largest Abelian Subgroup              C1    NOp =  1
+ Nuclear Repulsion Energy =         972.35421834 hartrees
+ There are       52 alpha and       52 beta electrons
+ Requested basis set is cc-pVDZ
+ There are 105 shells and 235 basis functions
+
+ Total QAlloc Memory Limit   8000 MB
+ Mega-Array Size       188 MB
+ MEM_STATIC part       192 MB
+ A cutoff of  1.0D-11 yielded   4519 shell pairs
+ There are     22919 function pairs (     25914 Cartesian)
+ Smallest overlap matrix eigenvalue = 2.22E-03
+
+ Scale SEOQF with 1.000000e-01/1.000000e-01/1.000000e+00
+
+ Standard Electronic Orientation quadrupole field applied
+ Nucleus-field energy     =     0.0000000347 hartrees
+ Guess from superposition of atomic densities
+ Warning:  Energy on first SCF cycle will be non-variational
+ SAD guess density has 104.000000 electrons
+
+ -----------------------------------------------------------------------
+  General SCF calculation program by
+  Eric Jon Sundstrom, Paul Horn, Yuezhi Mao, Dmitri Zuev, Alec White,
+  David Stuck, Shaama M.S., Shane Yost, Joonho Lee, David Small,
+  Daniel Levine, Susi Lehtola, Hugh Burton, Evgeny Epifanovsky,
+  Bang C. Huynh
+ -----------------------------------------------------------------------
+ Exchange:     0.1900 Hartree-Fock + 0.3500 B88 + 0.4600 muB88 + LR-HF
+ Correlation:  0.1900 VWN5 + 0.8100 LYP
+ Using SG-1 standard quadrature grid
+ Dispersion:   Grimme D3
+ using 32 threads for integral computing
+ -------------------------------------------------------
+ OpenMP Integral computing Module                
+ Release: version 1.0, May 2013, Q-Chem Inc. Pittsburgh 
+ -------------------------------------------------------
+ A restricted SCF calculation will be
+ performed using DIIS
+ SCF converges when DIIS error is below 1.0e-08
+ ---------------------------------------
+  Cycle       Energy         DIIS error
+ ---------------------------------------
+    1    -729.2039435438      5.78e-02  
+    2    -723.9175917611      6.98e-03  
+    3    -723.7745918870      8.81e-03  
+    4    -724.1934415851      1.22e-03  
+    5    -724.2016614236      4.38e-04  
+    6    -724.2028051896      7.02e-05  
+    7    -724.2028365569      2.39e-05  
+    8    -724.2028398542      9.81e-06  
+    9    -724.2028404946      2.37e-06  
+   10    -724.2028405395      1.11e-06  
+   11    -724.2028405477      3.24e-07  
+   12    -724.2028405479      7.39e-08  
+   13    -724.2028405468      4.06e-08  
+   14    -724.2028405465      6.46e-09  Convergence criterion met
+ ---------------------------------------
+ SCF time:   CPU 574.73s  wall 19.00s 
+ SCF   energy in the final basis set =     -724.2028405465
+ Total energy in the final basis set =     -724.2028405465
+ 
+ MAX_CIS_SUBSPACE fits in available memory
+ Direct TDDFT/TDA calculation will be performed
+ Exchange:     0.1900 Hartree-Fock + 0.3500 B88 + 0.4600 muB88 + LR-HF
+ Correlation:  0.1900 VWN5 + 0.8100 LYP
+ Using SG-1 standard quadrature grid
+ Dispersion:   Grimme D3
+ Triplet excitation energies requested
+ Singlet excitation energies requested
+ CIS energy converged when residual is below 10e- 6
+ ---------------------------------------------------
+ Iter    Rts Conv    Rts Left    Ttl Dev     Max Dev
+ ---------------------------------------------------
+   1         0           6      0.002046    0.000378
+   2         0           6      0.000789    0.000180
+   3         0           6      0.000374    0.000088
+   4         0           6      0.000187    0.000057
+   5         1           5      0.000084    0.000030
+   6         1           5      0.000043    0.000013
+   7         2           4      0.000096    0.000087
+   8         3           3      0.000032    0.000028
+   9         4           2      0.000014    0.000011
+  10         5           1      0.000006    0.000005
+  11         5           1      0.000003    0.000001
+  12         6           0      0.000002    0.000001    Roots Converged
+ ---------------------------------------------------
+ Triplets done: starting singlet calculation
+ ---------------------------------------------------
+ Iter    Rts Conv    Rts Left    Ttl Dev     Max Dev
+ ---------------------------------------------------
+  13         0           6      0.004460    0.001247
+  14         0           6      0.001159    0.000235
+  15         0           6      0.000552    0.000106
+  16         0           6      0.000977    0.000702
+  17         0           6      0.000348    0.000204
+  18         0           6      0.000151    0.000082
+  19         1           5      0.000072    0.000035
+  20         2           4      0.000063    0.000027
+  21         3           3      0.000240    0.000221
+  22         3           3      0.000173    0.000166
+  23         3           3      0.000096    0.000093
+  24         5           1      0.000045    0.000043
+  25         5           1      0.000033    0.000032
+  26         5           1      0.000049    0.000048
+  27         5           1      0.000030    0.000029
+  28         5           1      0.000011    0.000010
+  29         5           1      0.000005    0.000004
+  30         5           1      0.000003    0.000001
+  31         6           0      0.000002    0.000000    Roots Converged
+ ---------------------------------------------------
+ 
+ ---------------------------------------------------
+         TDDFT/TDA Excitation Energies              
+ ---------------------------------------------------
+
+ Excited state   1: excitation energy (eV) =    3.4271
+ Total energy for state  1:                  -724.07689756 au
+    Multiplicity: Triplet
+    Trans. Mom.:  0.0000 X   0.0000 Y   0.0000 Z
+    Strength   :     0.0000000000
+    D(   52) --> V(    1) amplitude =  0.9371
+    D(   52) --> V(    2) amplitude = -0.2415
+
+ Excited state   2: excitation energy (eV) =    3.8686
+ Total energy for state  2:                  -724.06067180 au
+    Multiplicity: Singlet
+    Trans. Mom.:  0.4081 X  -0.0000 Y   0.0000 Z
+    Strength   :     0.0157860624
+    D(   52) --> V(    1) amplitude =  0.9518
+
+ Excited state   3: excitation energy (eV) =    4.1451
+ Total energy for state  3:                  -724.05051146 au
+    Multiplicity: Triplet
+    Trans. Mom.:  0.0000 X   0.0000 Y   0.0000 Z
+    Strength   :     0.0000000000
+    D(   51) --> V(    2) amplitude = -0.3529
+    D(   52) --> V(    1) amplitude =  0.2467
+    D(   52) --> V(    2) amplitude =  0.8681
+
+ Excited state   4: excitation energy (eV) =    4.1661
+ Total energy for state  4:                  -724.04974031 au
+    Multiplicity: Triplet
+    Trans. Mom.:  0.0000 X   0.0000 Y   0.0000 Z
+    Strength   :     0.0000000000
+    D(   48) --> V(    1) amplitude =  0.2823
+    D(   52) --> V(    3) amplitude =  0.9171
+
+ Excited state   5: excitation energy (eV) =    4.3565
+ Total energy for state  5:                  -724.04274032 au
+    Multiplicity: Triplet
+    Trans. Mom.:  0.0000 X   0.0000 Y   0.0000 Z
+    Strength   :     0.0000000000
+    D(   47) --> V(    1) amplitude = -0.3889
+    D(   50) --> V(    1) amplitude =  0.8598
+    D(   50) --> V(    2) amplitude = -0.2307
+
+ Excited state   6: excitation energy (eV) =    4.5371
+ Total energy for state  6:                  -724.03610405 au
+    Multiplicity: Singlet
+    Trans. Mom.:  0.0000 X  -0.0000 Y  -0.0000 Z
+    Strength   :     0.0000000000
+    D(   47) --> V(    1) amplitude = -0.3968
+    D(   50) --> V(    1) amplitude =  0.8652
+    D(   50) --> V(    2) amplitude = -0.2192
+
+ Excited state   7: excitation energy (eV) =    4.8040
+ Total energy for state  7:                  -724.02629522 au
+    Multiplicity: Triplet
+    Trans. Mom.:  0.0000 X   0.0000 Y   0.0000 Z
+    Strength   :     0.0000000000
+    D(   48) --> V(    3) amplitude =  0.3385
+    D(   51) --> V(    1) amplitude =  0.7993
+    D(   51) --> V(    2) amplitude =  0.2813
+    D(   52) --> V(    2) amplitude =  0.2751
+
+ Excited state   8: excitation energy (eV) =    4.8303
+ Total energy for state  8:                  -724.02532956 au
+    Multiplicity: Triplet
+    Trans. Mom.:  0.0000 X   0.0000 Y   0.0000 Z
+    Strength   :     0.0000000000
+    D(   48) --> V(    1) amplitude =  0.7348
+    D(   48) --> V(    2) amplitude =  0.3527
+    D(   51) --> V(    3) amplitude =  0.4062
+    D(   52) --> V(    3) amplitude = -0.2819
+
+ Excited state   9: excitation energy (eV) =    5.0231
+ Total energy for state  9:                  -724.01824341 au
+    Multiplicity: Singlet
+    Trans. Mom.:  0.0000 X   0.0000 Y  -0.0299 Z
+    Strength   :     0.0001100024
+    D(   47) --> V(    3) amplitude = -0.3586
+    D(   49) --> V(    1) amplitude =  0.8835
+
+ Excited state  10: excitation energy (eV) =    5.0768
+ Total energy for state 10:                  -724.01627057 au
+    Multiplicity: Singlet
+    Trans. Mom.:  0.0000 X  -0.0000 Y   0.0000 Z
+    Strength   :     0.0000000001
+    D(   47) --> V(    1) amplitude = -0.7809
+    D(   49) --> V(    3) amplitude =  0.3894
+    D(   50) --> V(    1) amplitude = -0.3714
+
+ Excited state  11: excitation energy (eV) =    5.5060
+ Total energy for state 11:                  -724.00049874 au
+    Multiplicity: Singlet
+    Trans. Mom.: -1.2942 X  -0.0000 Y  -0.0000 Z
+    Strength   :     0.2259500842
+    D(   48) --> V(    3) amplitude =  0.2122
+    D(   52) --> V(    2) amplitude =  0.9311
+
+ Excited state  12: excitation energy (eV) =    5.5437
+ Total energy for state 12:                  -723.99911167 au
+    Multiplicity: Singlet
+    Trans. Mom.: -0.0001 X   0.0000 Y   0.1516 Z
+    Strength   :     0.0031205264
+    D(   46) --> V(    1) amplitude = -0.3723
+    D(   49) --> V(    2) amplitude =  0.8085
+    D(   50) --> V(    3) amplitude = -0.3667
+ 
+ ---------------------------------------------------
+  SETman timing summary (seconds)
+  CPU time              2542.19s
+  System time              0.00s
+  Wall time               85.36s
+ Created directory /scratch/vkrishi/757135/NTO_all/plots
+================================================================================
+                             Excited State Analysis
+================================================================================
+
+  Ground State (Reference) :
+  -------------------------
+    NOs
+      Occupation of frontier NOs:
+         0.0000   0.0000   0.0000   2.0000   2.0000   2.0000
+      Number of electrons: 104.000000
+      Number of unpaired electrons: n_u = -0.00000, n_u,nl =  0.00000
+    
+    Mulliken Population Analysis
+    Atom      Charge (e)
+    --------------------
+     1 N       -0.207887
+     2 C        0.119438
+     3 N       -0.212478
+     4 C        0.241672
+     5 N       -0.244550
+     6 C        0.243878
+     7 N       -0.199791
+     8 C        0.118742
+     9 C        0.243878
+    10 N       -0.199791
+    11 N       -0.207886
+    12 C        0.119438
+    13 N       -0.212479
+    14 N       -0.046552
+    15 N       -0.046552
+    16 H        0.115588
+    17 H        0.116910
+    18 H        0.116910
+    19 H        0.115588
+    20 H        0.025923
+    --------------------
+    Sum:       -0.000000
+    
+    Multipole moment analysis of the density matrix
+      Molecular charge:                      -0.000000
+      Number of electrons:                   104.000000
+        Center of electronic charge [Ang]: [ -0.000000,  -0.006939,  -0.000000]
+      Total nuclear charge:                  104.000000
+        Center of nuclear charge [Ang]:    [  0.000000,   0.000000,   0.000000]
+      Dipole moment [D]:                     3.466200
+        Cartesian components [D]:          [  0.000004,   3.466200,   0.000037]
+      RMS size of the density [Ang]:         2.676166
+        Cartesian components [Ang]:        [  2.042692,   1.680145,   0.407907]
+    
+
+  ----------------------------------------------------------------------------
+                  Analysis of Unrelaxed Density Matrices
+  ----------------------------------------------------------------------------
+
+  Triplet 1 :
+  -------------------------
+    NOs
+      Occupation of frontier NOs:
+         0.0083   0.0168   0.9732   1.0268   1.9832   1.9917
+      Number of electrons: 104.000000
+      Number of unpaired electrons: n_u =  2.00000, n_u,nl =  1.99989
+      NO participation ratio (PR_NO):  2.111072
+    
+    NDOs
+      Leading detachment eigenvalues:
+        -0.9732  -0.0168  -0.0083
+      Leading attachment eigenvalues:
+         0.9732   0.0168   0.0083
+      Number of detached / attached electrons: p_D =  1.0000, p_A =  1.0000
+      Number of involved orbitals: PR_D =  1.055536, PR_A =  1.055536
+    
+    Mulliken Population Analysis
+    Atom      Charge (e)              h+              e-           Del q
+    --------------------------------------------------------------------
+     1 N       -0.081924        0.153650       -0.027688        0.125962
+     2 C        0.090835        0.008873       -0.037475       -0.028603
+     3 N       -0.163850        0.076061       -0.027433        0.048629
+     4 C        0.240304        0.004696       -0.006064       -0.001368
+     5 N       -0.334586        0.000725       -0.090761       -0.090036
+     6 C        0.119485        0.015405       -0.139798       -0.124393
+     7 N       -0.009692        0.230652       -0.040553        0.190099
+     8 C       -0.193272        0.012582       -0.324596       -0.312014
+     9 C        0.119485        0.015405       -0.139798       -0.124393
+    10 N       -0.009691        0.230652       -0.040552        0.190100
+    11 N       -0.081924        0.153650       -0.027687        0.125962
+    12 C        0.090835        0.008873       -0.037476       -0.028603
+    13 N       -0.163850        0.076062       -0.027433        0.048629
+    14 N       -0.054630        0.006225       -0.014303       -0.008078
+    15 N       -0.054629        0.006225       -0.014303       -0.008078
+    16 H        0.115449        0.000108       -0.000246       -0.000139
+    17 H        0.116810        0.000023       -0.000124       -0.000100
+    18 H        0.116810        0.000023       -0.000124       -0.000100
+    19 H        0.115449        0.000108       -0.000246       -0.000139
+    20 H        0.022586        0.000005       -0.003341       -0.003336
+    --------------------------------------------------------------------
+    Sum:       -0.000000        1.000000       -1.000000       -0.000000
+    
+    Multipole moment analysis of the density matrix
+      Molecular charge:                      -0.000000
+      Number of electrons:                   104.000000
+        Center of electronic charge [Ang]: [  0.000000,  -0.010309,  -0.000000]
+      Total nuclear charge:                  104.000000
+        Center of nuclear charge [Ang]:    [  0.000000,   0.000000,   0.000000]
+      Dipole moment [D]:                     5.149814
+        Cartesian components [D]:          [ -0.000002,   5.149814,   0.000031]
+      RMS size of the density [Ang]:         2.675950
+        Cartesian components [Ang]:        [  2.040201,   1.682627,   0.408726]
+    
+    Exciton analysis of the difference density matrix
+      <r_h> [Ang]:                  [ -0.000001,  -0.951962,  -0.000001]
+      <r_e> [Ang]:                  [  0.000000,  -1.302481,  -0.000000]
+      |<r_e - r_h>| [Ang]:            0.350519
+      Hole size [Ang]:                2.433001
+        Cartesian components [Ang]: [  1.735127,   1.575760,   0.652542]
+      Electron size [Ang]:            2.239466
+        Cartesian components [Ang]: [  1.397492,   1.602135,   0.703837]
+
+  Triplet 2 :
+  -------------------------
+    NOs
+      Occupation of frontier NOs:
+         0.0067   0.0074   0.9824   1.0176   1.9926   1.9933
+      Number of electrons: 104.000000
+      Number of unpaired electrons: n_u =  2.00000, n_u,nl =  1.99959
+      NO participation ratio (PR_NO):  2.072106
+    
+    NDOs
+      Leading detachment eigenvalues:
+        -0.9824  -0.0074  -0.0067
+      Leading attachment eigenvalues:
+         0.9824   0.0074   0.0067
+      Number of detached / attached electrons: p_D =  1.0000, p_A =  1.0000
+      Number of involved orbitals: PR_D =  1.036053, PR_A =  1.036053
+    
+    Mulliken Population Analysis
+    Atom      Charge (e)              h+              e-           Del q
+    --------------------------------------------------------------------
+     1 N       -0.164601        0.110510       -0.067224        0.043286
+     2 C        0.013812        0.015010       -0.120636       -0.105626
+     3 N        0.005014        0.266862       -0.049369        0.217493
+     4 C       -0.114925        0.015320       -0.371917       -0.356597
+     5 N       -0.294239        0.000201       -0.049890       -0.049689
+     6 C        0.243421        0.006912       -0.007369       -0.000457
+     7 N       -0.127956        0.072468       -0.000634        0.071834
+     8 C        0.120434        0.004485       -0.002793        0.001692
+     9 C        0.243422        0.006913       -0.007368       -0.000456
+    10 N       -0.127956        0.072468       -0.000634        0.071834
+    11 N       -0.164599        0.110510       -0.067222        0.043288
+    12 C        0.013809        0.015010       -0.120639       -0.105630
+    13 N        0.005016        0.266862       -0.049368        0.217494
+    14 N       -0.069809        0.017884       -0.041142       -0.023258
+    15 N       -0.069811        0.017883       -0.041143       -0.023260
+    16 H        0.115194        0.000089       -0.000483       -0.000394
+    17 H        0.116349        0.000261       -0.000823       -0.000561
+    18 H        0.116349        0.000261       -0.000823       -0.000561
+    19 H        0.115194        0.000089       -0.000483       -0.000394
+    20 H        0.025883        0.000002       -0.000042       -0.000039
+    --------------------------------------------------------------------
+    Sum:       -0.000000        1.000000       -1.000000       -0.000000
+    
+    Multipole moment analysis of the density matrix
+      Molecular charge:                      -0.000000
+      Number of electrons:                   104.000000
+        Center of electronic charge [Ang]: [ -0.000000,  -0.004119,  -0.000000]
+      Total nuclear charge:                  104.000000
+        Center of nuclear charge [Ang]:    [  0.000000,   0.000000,   0.000000]
+      Dipole moment [D]:                     2.057801
+        Cartesian components [D]:          [  0.000043,   2.057801,   0.000035]
+      RMS size of the density [Ang]:         2.674930
+        Cartesian components [Ang]:        [  2.043853,   1.676674,   0.408264]
+    
+    Exciton analysis of the difference density matrix
+      <r_h> [Ang]:                  [  0.000002,   0.589088,  -0.000003]
+      <r_e> [Ang]:                  [ -0.000006,   0.882309,  -0.000003]
+      |<r_e - r_h>| [Ang]:            0.293221
+      Hole size [Ang]:                2.402514
+        Cartesian components [Ang]: [  1.704340,   1.562553,   0.652477]
+      Electron size [Ang]:            2.156258
+        Cartesian components [Ang]: [  1.843484,   0.891612,   0.675311]
+
+  Triplet 3 :
+  -------------------------
+    NOs
+      Occupation of frontier NOs:
+         0.0063   0.1016   0.8865   1.1135   1.8984   1.9937
+      Number of electrons: 104.000000
+      Number of unpaired electrons: n_u =  2.00000, n_u,nl =  2.02366
+      NO participation ratio (PR_NO):  2.511568
+    
+    NDOs
+      Leading detachment eigenvalues:
+        -0.8865  -0.1016  -0.0063
+      Leading attachment eigenvalues:
+         0.8865   0.1016   0.0063
+      Number of detached / attached electrons: p_D =  1.0000, p_A =  1.0000
+      Number of involved orbitals: PR_D =  1.255784, PR_A =  1.255784
+    
+    Mulliken Population Analysis
+    Atom      Charge (e)              h+              e-           Del q
+    --------------------------------------------------------------------
+     1 N       -0.066544        0.174010       -0.032668        0.141342
+     2 C        0.064377        0.010828       -0.065889       -0.055061
+     3 N       -0.179211        0.063752       -0.030485        0.033267
+     4 C        0.243178        0.005942       -0.004436        0.001506
+     5 N       -0.252513        0.011898       -0.019861       -0.007963
+     6 C        0.040730        0.013689       -0.216836       -0.203147
+     7 N       -0.105702        0.200646       -0.106558        0.094088
+     8 C        0.112721        0.016332       -0.022353       -0.006021
+     9 C        0.040729        0.013689       -0.216837       -0.203148
+    10 N       -0.105702        0.200647       -0.106559        0.094088
+    11 N       -0.066545        0.174010       -0.032669        0.141341
+    12 C        0.064381        0.010828       -0.065885       -0.055057
+    13 N       -0.179212        0.063752       -0.030486        0.033267
+    14 N       -0.050334        0.019595       -0.023377       -0.003783
+    15 N       -0.050332        0.019596       -0.023376       -0.003780
+    16 H        0.115341        0.000248       -0.000495       -0.000247
+    17 H        0.116739        0.000129       -0.000300       -0.000171
+    18 H        0.116739        0.000129       -0.000300       -0.000171
+    19 H        0.115341        0.000248       -0.000495       -0.000247
+    20 H        0.025819        0.000031       -0.000134       -0.000104
+    --------------------------------------------------------------------
+    Sum:       -0.000000        1.000000       -1.000000       -0.000000
+    
+    Multipole moment analysis of the density matrix
+      Molecular charge:                      -0.000000
+      Number of electrons:                   104.000000
+        Center of electronic charge [Ang]: [  0.000000,  -0.005729,  -0.000000]
+      Total nuclear charge:                  104.000000
+        Center of nuclear charge [Ang]:    [  0.000000,   0.000000,   0.000000]
+      Dipole moment [D]:                     2.861967
+        Cartesian components [D]:          [ -0.000054,   2.861967,   0.000038]
+      RMS size of the density [Ang]:         2.674210
+        Cartesian components [Ang]:        [  2.041453,   1.678461,   0.408209]
+    
+    Exciton analysis of the difference density matrix
+      <r_h> [Ang]:                  [ -0.000005,  -0.827252,  -0.000001]
+      <r_e> [Ang]:                  [  0.000007,  -0.701454,  -0.000002]
+      |<r_e - r_h>| [Ang]:            0.125798
+      Hole size [Ang]:                2.508518
+        Cartesian components [Ang]: [  1.857512,   1.554175,   0.653342]
+      Electron size [Ang]:            2.322628
+        Cartesian components [Ang]: [  1.710060,   1.420495,   0.672675]
+
+  Triplet 4 :
+  -------------------------
+    NOs
+      Occupation of frontier NOs:
+         0.0010   0.0019   0.9961   1.0039   1.9981   1.9990
+      Number of electrons: 104.000000
+      Number of unpaired electrons: n_u =  2.00000, n_u,nl =  1.99998
+      NO participation ratio (PR_NO):  2.015796
+    
+    NDOs
+      Leading detachment eigenvalues:
+        -0.9961  -0.0019  -0.0010
+      Leading attachment eigenvalues:
+         0.9961   0.0019   0.0010
+      Number of detached / attached electrons: p_D =  1.0000, p_A =  1.0000
+      Number of involved orbitals: PR_D =  1.007898, PR_A =  1.007898
+    
+    Mulliken Population Analysis
+    Atom      Charge (e)              h+              e-           Del q
+    --------------------------------------------------------------------
+     1 N       -0.227581        0.006193       -0.025887       -0.019694
+     2 C        0.095857        0.001271       -0.024853       -0.023582
+     3 N       -0.222243        0.007400       -0.017164       -0.009764
+     4 C        0.240012        0.002576       -0.004236       -0.001660
+     5 N       -0.291978        0.034191       -0.081619       -0.047428
+     6 C        0.164998        0.032501       -0.111381       -0.078880
+     7 N        0.138232        0.399831       -0.061809        0.338022
+     8 C       -0.219762        0.067155       -0.405660       -0.338504
+     9 C        0.164997        0.032500       -0.111381       -0.078881
+    10 N        0.138230        0.399829       -0.061808        0.338021
+    11 N       -0.227581        0.006193       -0.025887       -0.019694
+    12 C        0.095857        0.001271       -0.024853       -0.023582
+    13 N       -0.222243        0.007400       -0.017164       -0.009764
+    14 N       -0.056807        0.000441       -0.010696       -0.010255
+    15 N       -0.056807        0.000441       -0.010696       -0.010255
+    16 H        0.115772        0.000357       -0.000173        0.000184
+    17 H        0.116890        0.000065       -0.000085       -0.000020
+    18 H        0.116890        0.000065       -0.000085       -0.000020
+    19 H        0.115772        0.000357       -0.000173        0.000184
+    20 H        0.021496       -0.000036       -0.004391       -0.004427
+    --------------------------------------------------------------------
+    Sum:       -0.000000        1.000000       -1.000000       -0.000000
+    
+    Multipole moment analysis of the density matrix
+      Molecular charge:                      -0.000000
+      Number of electrons:                   104.000000
+        Center of electronic charge [Ang]: [ -0.000000,  -0.001386,  -0.000000]
+      Total nuclear charge:                  104.000000
+        Center of nuclear charge [Ang]:    [  0.000000,   0.000000,   0.000000]
+      Dipole moment [D]:                     0.692590
+        Cartesian components [D]:          [  0.000019,   0.692590,   0.000039]
+      RMS size of the density [Ang]:         2.674390
+        Cartesian components [Ang]:        [  2.041305,   1.678008,   0.411979]
+    
+    Exciton analysis of the difference density matrix
+      <r_h> [Ang]:                  [  0.000003,  -2.233253,   0.000001]
+      <r_e> [Ang]:                  [  0.000000,  -1.655803,   0.000001]
+      |<r_e - r_h>| [Ang]:            0.577450
+      Hole size [Ang]:                1.794047
+        Cartesian components [Ang]: [  1.503016,   0.900385,   0.385815]
+      Electron size [Ang]:            2.114537
+        Cartesian components [Ang]: [  1.292325,   1.518260,   0.704306]
+
+  Triplet 5 :
+  -------------------------
+    NOs
+      Occupation of frontier NOs:
+         0.0950   0.1542   0.7460   1.2540   1.8458   1.9050
+      Number of electrons: 104.000000
+      Number of unpaired electrons: n_u =  2.00000, n_u,nl =  1.97786
+      NO participation ratio (PR_NO):  3.393800
+    
+    NDOs
+      Leading detachment eigenvalues:
+        -0.7460  -0.1542  -0.0950
+      Leading attachment eigenvalues:
+         0.7460   0.1542   0.0950
+      Number of detached / attached electrons: p_D =  1.0000, p_A =  1.0000
+      Number of involved orbitals: PR_D =  1.696900, PR_A =  1.696900
+    
+    Mulliken Population Analysis
+    Atom      Charge (e)              h+              e-           Del q
+    --------------------------------------------------------------------
+     1 N       -0.175334        0.046445       -0.013893        0.032552
+     2 C       -0.030731        0.020454       -0.170623       -0.150169
+     3 N       -0.099241        0.148279       -0.035041        0.113238
+     4 C        0.182116        0.013932       -0.073488       -0.059556
+     5 N       -0.308677        0.020107       -0.084234       -0.064127
+     6 C        0.165839        0.006431       -0.084470       -0.078039
+     7 N       -0.173412        0.041383       -0.015005        0.026378
+     8 C        0.028851        0.002189       -0.092080       -0.089891
+     9 C        0.165845        0.006431       -0.084464       -0.078033
+    10 N       -0.173413        0.041384       -0.015006        0.026378
+    11 N       -0.175337        0.046443       -0.013893        0.032550
+    12 C       -0.030720        0.020452       -0.170611       -0.150158
+    13 N       -0.099245        0.148272       -0.035039        0.113233
+    14 N        0.114598        0.215085       -0.053935        0.161150
+    15 N        0.114584        0.215067       -0.053931        0.161135
+    16 H        0.116549        0.001855       -0.000894        0.000961
+    17 H        0.118056        0.001968       -0.000823        0.001146
+    18 H        0.118056        0.001968       -0.000823        0.001146
+    19 H        0.116549        0.001855       -0.000894        0.000961
+    20 H        0.025068        0.000001       -0.000855       -0.000854
+    --------------------------------------------------------------------
+    Sum:       -0.000000        1.000000       -1.000000       -0.000000
+    
+    Multipole moment analysis of the density matrix
+      Molecular charge:                      -0.000000
+      Number of electrons:                   104.000000
+        Center of electronic charge [Ang]: [ -0.000000,  -0.015377,  -0.000000]
+      Total nuclear charge:                  104.000000
+        Center of nuclear charge [Ang]:    [  0.000000,   0.000000,   0.000000]
+      Dipole moment [D]:                     7.681169
+        Cartesian components [D]:          [  0.000144,   7.681169,   0.000072]
+      RMS size of the density [Ang]:         2.670704
+        Cartesian components [Ang]:        [  2.036415,   1.678958,   0.408377]
+    
+    Exciton analysis of the difference density matrix
+      <r_h> [Ang]:                  [  0.000080,   1.041102,   0.000000]
+      <r_e> [Ang]:                  [  0.000050,   0.163569,  -0.000007]
+      |<r_e - r_h>| [Ang]:            0.877533
+      Hole size [Ang]:                2.953040
+        Cartesian components [Ang]: [  2.564384,   1.308200,   0.658020]
+      Electron size [Ang]:            2.599912
+        Cartesian components [Ang]: [  1.978191,   1.540581,   0.687684]
+
+  Triplet 6 :
+  -------------------------
+    NOs
+      Occupation of frontier NOs:
+         0.0136   0.2780   0.6995   1.3005   1.7220   1.9864
+      Number of electrons: 104.000000
+      Number of unpaired electrons: n_u =  2.00000, n_u,nl =  2.11506
+      NO participation ratio (PR_NO):  3.528771
+    
+    NDOs
+      Leading detachment eigenvalues:
+        -0.6995  -0.2780  -0.0136
+      Leading attachment eigenvalues:
+         0.6995   0.2780   0.0136
+      Number of detached / attached electrons: p_D =  1.0000, p_A =  1.0000
+      Number of involved orbitals: PR_D =  1.764385, PR_A =  1.764385
+    
+    Mulliken Population Analysis
+    Atom      Charge (e)              h+              e-           Del q
+    --------------------------------------------------------------------
+     1 N       -0.129547        0.087237       -0.008898        0.078339
+     2 C       -0.039802        0.014837       -0.174077       -0.159240
+     3 N       -0.138677        0.099888       -0.026087        0.073801
+     4 C        0.183490        0.011410       -0.069592       -0.058182
+     5 N       -0.180792        0.153543       -0.089785        0.063758
+     6 C        0.159078        0.007045       -0.091844       -0.084799
+     7 N       -0.220008        0.005335       -0.025553       -0.020218
+     8 C        0.048623        0.000953       -0.071072       -0.070119
+     9 C        0.159073        0.007045       -0.091850       -0.084804
+    10 N       -0.220008        0.005335       -0.025552       -0.020217
+    11 N       -0.129545        0.087240       -0.008899        0.078342
+    12 C       -0.039812        0.014838       -0.174089       -0.159251
+    13 N       -0.138672        0.099895       -0.026089        0.073806
+    14 N        0.096358        0.199099       -0.056190        0.142909
+    15 N        0.096372        0.199117       -0.056193        0.142924
+    16 H        0.116433        0.001784       -0.000939        0.000845
+    17 H        0.117853        0.001806       -0.000863        0.000943
+    18 H        0.117853        0.001805       -0.000863        0.000943
+    19 H        0.116433        0.001784       -0.000939        0.000845
+    20 H        0.025299        0.000004       -0.000627       -0.000624
+    --------------------------------------------------------------------
+    Sum:       -0.000000        1.000000       -1.000000       -0.000000
+    
+    Multipole moment analysis of the density matrix
+      Molecular charge:                      -0.000000
+      Number of electrons:                   104.000000
+        Center of electronic charge [Ang]: [  0.000000,  -0.014218,  -0.000000]
+      Total nuclear charge:                  104.000000
+        Center of nuclear charge [Ang]:    [  0.000000,   0.000000,   0.000000]
+      Dipole moment [D]:                     7.102481
+        Cartesian components [D]:          [ -0.000143,   7.102481,   0.000079]
+      RMS size of the density [Ang]:         2.672373
+        Cartesian components [Ang]:        [  2.037041,   1.680860,   0.408350]
+    
+    Exciton analysis of the difference density matrix
+      <r_h> [Ang]:                  [ -0.000079,   0.909046,   0.000002]
+      <r_e> [Ang]:                  [ -0.000049,   0.151993,  -0.000007]
+      |<r_e - r_h>| [Ang]:            0.757053
+      Hole size [Ang]:                2.831110
+        Cartesian components [Ang]: [  2.526286,   1.098341,   0.653230]
+      Electron size [Ang]:            2.593128
+        Cartesian components [Ang]: [  1.996159,   1.508438,   0.681379]
+
+  Singlet 1 :
+  -------------------------
+    NOs
+      Occupation of frontier NOs:
+         0.0164   0.0286   0.9516   1.0484   1.9714   1.9836
+      Number of electrons: 104.000000
+      Number of unpaired electrons: n_u =  2.00000, n_u,nl =  1.99912
+      NO participation ratio (PR_NO):  2.205923
+    
+    NDOs
+      Leading detachment eigenvalues:
+        -0.9516  -0.0286  -0.0164
+      Leading attachment eigenvalues:
+         0.9516   0.0286   0.0164
+      Number of detached / attached electrons: p_D =  1.0000, p_A =  1.0000
+      Number of involved orbitals: PR_D =  1.102962, PR_A =  1.102962
+    
+    Mulliken Population Analysis
+    Atom      Charge (e)              h+              e-           Del q
+    --------------------------------------------------------------------
+     1 N       -0.058197        0.156052       -0.006362        0.149689
+     2 C        0.014025        0.009084       -0.114498       -0.105413
+     3 N       -0.080991        0.141574       -0.010086        0.131488
+     4 C        0.178972        0.008222       -0.070921       -0.062700
+     5 N       -0.373465        0.000354       -0.129269       -0.128915
+     6 C        0.139360        0.010089       -0.114607       -0.104518
+     7 N       -0.048857        0.169135       -0.018202        0.150934
+     8 C       -0.054205        0.012251       -0.185198       -0.172947
+     9 C        0.139360        0.010089       -0.114606       -0.104518
+    10 N       -0.048856        0.169136       -0.018201        0.150934
+    11 N       -0.058197        0.156052       -0.006362        0.149690
+    12 C        0.014025        0.009084       -0.114497       -0.105413
+    13 N       -0.080990        0.141574       -0.010086        0.131488
+    14 N       -0.084394        0.003551       -0.041393       -0.037842
+    15 N       -0.084394        0.003551       -0.041393       -0.037842
+    16 H        0.115002        0.000055       -0.000641       -0.000586
+    17 H        0.116381        0.000034       -0.000563       -0.000529
+    18 H        0.116381        0.000034       -0.000563       -0.000529
+    19 H        0.115002        0.000055       -0.000641       -0.000586
+    20 H        0.024039        0.000025       -0.001909       -0.001884
+    --------------------------------------------------------------------
+    Sum:       -0.000000        1.000000       -1.000000       -0.000000
+    
+    Multipole moment analysis of the density matrix
+      Molecular charge:                      -0.000000
+      Number of electrons:                   104.000000
+        Center of electronic charge [Ang]: [  0.000000,  -0.007159,  -0.000000]
+      Total nuclear charge:                  104.000000
+        Center of nuclear charge [Ang]:    [  0.000000,   0.000000,   0.000000]
+      Dipole moment [D]:                     3.576309
+        Cartesian components [D]:          [ -0.000008,   3.576309,   0.000040]
+      RMS size of the density [Ang]:         2.676187
+        Cartesian components [Ang]:        [  2.042766,   1.679912,   0.408631]
+    
+    Exciton analysis of the difference density matrix
+      <r_h> [Ang]:                  [ -0.000002,  -0.428104,  -0.000002]
+      <r_e> [Ang]:                  [  0.000001,  -0.451028,  -0.000003]
+      |<r_e - r_h>| [Ang]:            0.022924
+      Hole size [Ang]:                2.506697
+        Cartesian components [Ang]: [  1.718602,   1.704665,   0.651196]
+      Electron size [Ang]:            2.505059
+        Cartesian components [Ang]: [  1.727788,   1.674669,   0.696816]
+
+  Singlet 2 :
+  -------------------------
+    NOs
+      Occupation of frontier NOs:
+         0.0013   0.0090   0.9892   1.0108   1.9910   1.9987
+      Number of electrons: 104.000000
+      Number of unpaired electrons: n_u =  2.00000, n_u,nl =  2.00019
+      NO participation ratio (PR_NO):  2.043791
+    
+    NDOs
+      Leading detachment eigenvalues:
+        -0.9892  -0.0090  -0.0013
+      Leading attachment eigenvalues:
+         0.9892   0.0090   0.0013
+      Number of detached / attached electrons: p_D =  1.0000, p_A =  1.0000
+      Number of involved orbitals: PR_D =  1.021895, PR_A =  1.021895
+    
+    Mulliken Population Analysis
+    Atom      Charge (e)              h+              e-           Del q
+    --------------------------------------------------------------------
+     1 N       -0.229521        0.006272       -0.027907       -0.021635
+     2 C        0.092021        0.001147       -0.028564       -0.027418
+     3 N       -0.224571        0.007315       -0.019408       -0.012093
+     4 C        0.239682        0.002692       -0.004682       -0.001990
+     5 N       -0.297950        0.036372       -0.089772       -0.053400
+     6 C        0.147923        0.032963       -0.128918       -0.095955
+     7 N        0.149696        0.398964       -0.049478        0.349486
+     8 C       -0.183843        0.065635       -0.368220       -0.302585
+     9 C        0.147922        0.032963       -0.128919       -0.095956
+    10 N        0.149697        0.398965       -0.049477        0.349488
+    11 N       -0.229521        0.006272       -0.027907       -0.021635
+    12 C        0.092021        0.001147       -0.028564       -0.027417
+    13 N       -0.224571        0.007315       -0.019408       -0.012093
+    14 N       -0.058146        0.000455       -0.012050       -0.011594
+    15 N       -0.058146        0.000455       -0.012050       -0.011594
+    16 H        0.115749        0.000359       -0.000198        0.000161
+    17 H        0.116888        0.000075       -0.000098       -0.000022
+    18 H        0.116888        0.000075       -0.000098       -0.000022
+    19 H        0.115749        0.000359       -0.000198        0.000161
+    20 H        0.022035        0.000201       -0.004089       -0.003888
+    --------------------------------------------------------------------
+    Sum:       -0.000000        1.000000       -1.000000       -0.000000
+    
+    Multipole moment analysis of the density matrix
+      Molecular charge:                      -0.000000
+      Number of electrons:                   104.000000
+        Center of electronic charge [Ang]: [  0.000000,  -0.000003,  -0.000000]
+      Total nuclear charge:                  104.000000
+        Center of nuclear charge [Ang]:    [  0.000000,   0.000000,   0.000000]
+      Dipole moment [D]:                     0.001706
+        Cartesian components [D]:          [ -0.000010,   0.001706,   0.000040]
+      RMS size of the density [Ang]:         2.673908
+        Cartesian components [Ang]:        [  2.041571,   1.676916,   0.411975]
+    
+    Exciton analysis of the difference density matrix
+      <r_h> [Ang]:                  [ -0.000001,  -2.230135,   0.000001]
+      <r_e> [Ang]:                  [  0.000002,  -1.508847,   0.000000]
+      |<r_e - r_h>| [Ang]:            0.721288
+      Hole size [Ang]:                1.795514
+        Cartesian components [Ang]: [  1.502062,   0.904792,   0.386043]
+      Electron size [Ang]:            2.158566
+        Cartesian components [Ang]: [  1.334312,   1.543734,   0.704205]
+
+  Singlet 3 :
+  -------------------------
+    NOs
+      Occupation of frontier NOs:
+         0.0242   0.1441   0.8266   1.1734   1.8559   1.9758
+      Number of electrons: 104.000000
+      Number of unpaired electrons: n_u =  2.00000, n_u,nl =  2.02929
+      NO participation ratio (PR_NO):  2.838397
+    
+    NDOs
+      Leading detachment eigenvalues:
+        -0.8266  -0.1441  -0.0242
+      Leading attachment eigenvalues:
+         0.8266   0.1441   0.0242
+      Number of detached / attached electrons: p_D =  1.0000, p_A =  1.0000
+      Number of involved orbitals: PR_D =  1.419199, PR_A =  1.419199
+    
+    Mulliken Population Analysis
+    Atom      Charge (e)              h+              e-           Del q
+    --------------------------------------------------------------------
+     1 N       -0.066162        0.149098       -0.007374        0.141724
+     2 C        0.024741        0.025989       -0.120686       -0.094698
+     3 N       -0.061269        0.168717       -0.017507        0.151210
+     4 C        0.232653        0.040173       -0.049191       -0.009018
+     5 N       -0.288797        0.066173       -0.110420       -0.044247
+     6 C        0.145702        0.024425       -0.122600       -0.098175
+     7 N       -0.163427        0.064555       -0.028192        0.036363
+     8 C       -0.032423        0.009685       -0.160850       -0.151165
+     9 C        0.145702        0.024425       -0.122600       -0.098175
+    10 N       -0.163427        0.064556       -0.028192        0.036364
+    11 N       -0.066168        0.149092       -0.007374        0.141719
+    12 C        0.024741        0.025988       -0.120685       -0.094697
+    13 N       -0.061269        0.168716       -0.017507        0.151209
+    14 N       -0.088146       -0.000204       -0.041390       -0.041595
+    15 N       -0.088146       -0.000204       -0.041390       -0.041594
+    16 H        0.116282        0.001379       -0.000685        0.000694
+    17 H        0.117241        0.000903       -0.000572        0.000331
+    18 H        0.117241        0.000903       -0.000572        0.000331
+    19 H        0.116282        0.001379       -0.000685        0.000694
+    20 H        0.038649        0.014256       -0.001529        0.012727
+    --------------------------------------------------------------------
+    Sum:       -0.000000        1.000000       -1.000000        0.000000
+    
+    Multipole moment analysis of the density matrix
+      Molecular charge:                      -0.000000
+      Number of electrons:                   104.000000
+        Center of electronic charge [Ang]: [ -0.000000,  -0.012299,  -0.000000]
+      Total nuclear charge:                  104.000000
+        Center of nuclear charge [Ang]:    [  0.000000,   0.000000,   0.000000]
+      Dipole moment [D]:                     6.143724
+        Cartesian components [D]:          [  0.000061,   6.143724,   0.000042]
+      RMS size of the density [Ang]:         2.675888
+        Cartesian components [Ang]:        [  2.042246,   1.679310,   0.411734]
+    
+    Exciton analysis of the difference density matrix
+      <r_h> [Ang]:                  [  0.000017,   0.138916,  -0.000003]
+      <r_e> [Ang]:                  [  0.000005,  -0.418530,  -0.000004]
+      |<r_e - r_h>| [Ang]:            0.557445
+      Hole size [Ang]:                2.582179
+        Cartesian components [Ang]: [  1.822375,   1.787389,   0.389662]
+      Electron size [Ang]:            2.523424
+        Cartesian components [Ang]: [  1.769714,   1.660641,   0.691410]
+
+  Singlet 4 :
+  -------------------------
+    NOs
+      Occupation of frontier NOs:
+         0.0107   0.1754   0.8124   1.1876   1.8246   1.9893
+      Number of electrons: 104.000000
+      Number of unpaired electrons: n_u =  2.00000, n_u,nl =  2.06750
+      NO participation ratio (PR_NO):  2.894948
+    
+    NDOs
+      Leading detachment eigenvalues:
+        -0.8124  -0.1754  -0.0107
+      Leading attachment eigenvalues:
+         0.8124   0.1754   0.0107
+      Number of detached / attached electrons: p_D =  1.0000, p_A =  1.0000
+      Number of involved orbitals: PR_D =  1.447474, PR_A =  1.447474
+    
+    Mulliken Population Analysis
+    Atom      Charge (e)              h+              e-           Del q
+    --------------------------------------------------------------------
+     1 N        0.047280        0.261179       -0.006013        0.255166
+     2 C        0.019623        0.037701       -0.137517       -0.099816
+     3 N       -0.085913        0.145947       -0.019382        0.126565
+     4 C        0.204887        0.017207       -0.053991       -0.036785
+     5 N       -0.322936        0.030896       -0.109282       -0.078386
+     6 C        0.144549        0.022954       -0.122282       -0.099328
+     7 N       -0.219463        0.004656       -0.024328       -0.019672
+     8 C       -0.001434        0.001361       -0.121537       -0.120176
+     9 C        0.144544        0.022954       -0.122288       -0.099334
+    10 N       -0.219462        0.004656       -0.024327       -0.019671
+    11 N        0.047280        0.261180       -0.006013        0.255167
+    12 C        0.019624        0.037702       -0.137516       -0.099814
+    13 N       -0.085905        0.145955       -0.019381        0.126574
+    14 N       -0.092994       -0.000355       -0.046088       -0.046442
+    15 N       -0.092994       -0.000355       -0.046088       -0.046443
+    16 H        0.115533        0.000700       -0.000755       -0.000055
+    17 H        0.118425        0.002183       -0.000667        0.001515
+    18 H        0.118425        0.002183       -0.000667        0.001515
+    19 H        0.115533        0.000700       -0.000755       -0.000056
+    20 H        0.025398        0.000597       -0.001122       -0.000525
+    --------------------------------------------------------------------
+    Sum:       -0.000000        1.000000       -1.000000       -0.000000
+    
+    Multipole moment analysis of the density matrix
+      Molecular charge:                      -0.000000
+      Number of electrons:                   104.000000
+        Center of electronic charge [Ang]: [  0.000000,  -0.012282,  -0.000000]
+      Total nuclear charge:                  104.000000
+        Center of nuclear charge [Ang]:    [  0.000000,   0.000000,   0.000000]
+      Dipole moment [D]:                     6.135461
+        Cartesian components [D]:          [ -0.000028,   6.135461,   0.000049]
+      RMS size of the density [Ang]:         2.675789
+        Cartesian components [Ang]:        [  2.039532,   1.682457,   0.411698]
+    
+    Exciton analysis of the difference density matrix
+      <r_h> [Ang]:                  [ -0.000011,   0.338660,  -0.000002]
+      <r_e> [Ang]:                  [ -0.000004,  -0.217066,  -0.000004]
+      |<r_e - r_h>| [Ang]:            0.555725
+      Hole size [Ang]:                2.563382
+        Cartesian components [Ang]: [  2.177377,   1.295760,   0.388535]
+      Electron size [Ang]:            2.537587
+        Cartesian components [Ang]: [  1.843776,   1.601786,   0.688564]
+
+  Singlet 5 :
+  -------------------------
+    NOs
+      Occupation of frontier NOs:
+         0.0046   0.0645   0.9095   1.0905   1.9355   1.9954
+      Number of electrons: 104.000000
+      Number of unpaired electrons: n_u =  2.00000, n_u,nl =  1.99913
+      NO participation ratio (PR_NO):  2.405602
+    
+    NDOs
+      Leading detachment eigenvalues:
+        -0.9095  -0.0645  -0.0046
+      Leading attachment eigenvalues:
+         0.9095   0.0645   0.0046
+      Number of detached / attached electrons: p_D =  1.0000, p_A =  1.0000
+      Number of involved orbitals: PR_D =  1.202801, PR_A =  1.202801
+    
+    Mulliken Population Analysis
+    Atom      Charge (e)              h+              e-           Del q
+    --------------------------------------------------------------------
+     1 N       -0.152568        0.150140       -0.094821        0.055318
+     2 C        0.071119        0.010033       -0.058353       -0.048319
+     3 N       -0.151899        0.123028       -0.062449        0.060579
+     4 C       -0.016356        0.009122       -0.267150       -0.258028
+     5 N       -0.227087        0.027200       -0.009737        0.017463
+     6 C        0.192640        0.010527       -0.061764       -0.051238
+     7 N       -0.039331        0.177444       -0.016985        0.160459
+     8 C        0.032161        0.010445       -0.097025       -0.086580
+     9 C        0.192641        0.010527       -0.061763       -0.051237
+    10 N       -0.039331        0.177445       -0.016985        0.160460
+    11 N       -0.152567        0.150140       -0.094821        0.055319
+    12 C        0.071119        0.010034       -0.058353       -0.048320
+    13 N       -0.151899        0.123028       -0.062449        0.060579
+    14 N       -0.057991        0.005179       -0.016619       -0.011439
+    15 N       -0.057991        0.005179       -0.016619       -0.011439
+    16 H        0.115306        0.000132       -0.000414       -0.000282
+    17 H        0.116046        0.000088       -0.000952       -0.000864
+    18 H        0.116046        0.000088       -0.000952       -0.000864
+    19 H        0.115306        0.000132       -0.000414       -0.000282
+    20 H        0.024637        0.000088       -0.001374       -0.001286
+    --------------------------------------------------------------------
+    Sum:       -0.000000        1.000000       -1.000000       -0.000000
+    
+    Multipole moment analysis of the density matrix
+      Molecular charge:                      -0.000000
+      Number of electrons:                   104.000000
+        Center of electronic charge [Ang]: [  0.000000,  -0.000844,  -0.000000]
+      Total nuclear charge:                  104.000000
+        Center of nuclear charge [Ang]:    [  0.000000,   0.000000,   0.000000]
+      Dipole moment [D]:                     0.421577
+        Cartesian components [D]:          [ -0.000011,   0.421577,   0.000007]
+      RMS size of the density [Ang]:         2.674756
+        Cartesian components [Ang]:        [  2.042241,   1.678301,   0.408511]
+    
+    Exciton analysis of the difference density matrix
+      <r_h> [Ang]:                  [ -0.000003,  -0.523631,  -0.000008]
+      <r_e> [Ang]:                  [  0.000000,   0.110243,  -0.000002]
+      |<r_e - r_h>| [Ang]:            0.633873
+      Hole size [Ang]:                2.478821
+        Cartesian components [Ang]: [  1.711483,   1.672340,   0.647034]
+      Electron size [Ang]:            2.370023
+        Cartesian components [Ang]: [  1.654573,   1.552255,   0.685492]
+
+  Singlet 6 :
+  -------------------------
+    NOs
+      Occupation of frontier NOs:
+         0.1510   0.1515   0.6828   1.3172   1.8485   1.8490
+      Number of electrons: 104.000000
+      Number of unpaired electrons: n_u =  2.00000, n_u,nl =  1.93184
+      NO participation ratio (PR_NO):  3.905058
+    
+    NDOs
+      Leading detachment eigenvalues:
+        -0.6828  -0.1515  -0.1510
+      Leading attachment eigenvalues:
+         0.6828   0.1515   0.1510
+      Number of detached / attached electrons: p_D =  1.0000, p_A =  1.0000
+      Number of involved orbitals: PR_D =  1.952529, PR_A =  1.952529
+    
+    Mulliken Population Analysis
+    Atom      Charge (e)              h+              e-           Del q
+    --------------------------------------------------------------------
+     1 N       -0.220914        0.060320       -0.073347       -0.013027
+     2 C        0.073637        0.017830       -0.063631       -0.045801
+     3 N       -0.090755        0.176930       -0.055207        0.121723
+     4 C        0.058691        0.044988       -0.227969       -0.182981
+     5 N       -0.211441        0.060281       -0.027172        0.033109
+     6 C        0.186242        0.022810       -0.080445       -0.057635
+     7 N       -0.080513        0.147500       -0.028223        0.119277
+     8 C        0.040461        0.021769       -0.100050       -0.078281
+     9 C        0.186225        0.022813       -0.080466       -0.057653
+    10 N       -0.080475        0.147524       -0.028208        0.119316
+    11 N       -0.220893        0.060353       -0.073360       -0.013006
+    12 C        0.073689        0.017838       -0.063587       -0.045749
+    13 N       -0.090751        0.176958       -0.055230        0.121727
+    14 N       -0.066541        0.000334       -0.020323       -0.019989
+    15 N       -0.066528        0.000332       -0.020309       -0.019976
+    16 H        0.116969        0.001655       -0.000274        0.001381
+    17 H        0.116824        0.000347       -0.000433       -0.000086
+    18 H        0.116824        0.000347       -0.000433       -0.000086
+    19 H        0.116969        0.001655       -0.000274        0.001381
+    20 H        0.042280        0.017416       -0.001059        0.016357
+    --------------------------------------------------------------------
+    Sum:       -0.000000        1.000000       -1.000000        0.000000
+    
+    Multipole moment analysis of the density matrix
+      Molecular charge:                      -0.000000
+      Number of electrons:                   104.000000
+        Center of electronic charge [Ang]: [  0.000002,  -0.005277,  -0.000000]
+      Total nuclear charge:                  104.000000
+        Center of nuclear charge [Ang]:    [  0.000000,   0.000000,   0.000000]
+      Dipole moment [D]:                     2.635855
+        Cartesian components [D]:          [ -0.001221,   2.635855,   0.000037]
+      RMS size of the density [Ang]:         2.673834
+        Cartesian components [Ang]:        [  2.043439,   1.674624,   0.411559]
+    
+    Exciton analysis of the difference density matrix
+      <r_h> [Ang]:                  [ -0.000165,  -0.197153,   0.000001]
+      <r_e> [Ang]:                  [  0.000090,  -0.024280,   0.000001]
+      |<r_e - r_h>| [Ang]:            0.172873
+      Hole size [Ang]:                2.633709
+        Cartesian components [Ang]: [  1.539497,   2.100860,   0.390848]
+      Electron size [Ang]:            2.382254
+        Cartesian components [Ang]: [  1.639432,   1.588524,   0.681169]
+
+  ----------------------------------------------------------------------------
+                 Transition Density Matrix Analysis
+  ----------------------------------------------------------------------------
+
+  Triplet 1 :
+  -------------------------
+    NTOs
+      Leading SVs and energies [a.u.]:
+           0.9732   0.0168   0.0083   0.0008   0.0005   0.0002
+    E(h)  -0.2835  -0.3615  -0.3819  -0.4375  -0.4838  -0.4634 |  -0.2859
+    E(e)  -0.0160   0.0287   0.1454   0.2871   0.1849   1.0616 |  -0.0132
+    
+      Sum of SVs (Omega):               1.000000
+      Participation ratio (PR_NTO):     1.055536
+      Entanglement entropy (S_HE):      0.215158
+      Nr of entangled states (Z_HE):    1.160831
+      Renormalized S_HE/Z_HE:  0.215158 /  1.160831
+      SV-weighted gap [eV]:             7.421510
+    
+    CT numbers (Mulliken)
+      omega =     1.0000
+      <Phe> =     0.0000
+    
+    Exciton analysis of the transition density matrix
+      Trans. dipole moment [D]:             2.948195
+        Cartesian components [D]:         [ -2.948195,   0.000005,  -0.000003]
+      <r_h> [Ang]:                        [ -0.000001,  -0.951962,  -0.000001]
+      <r_e> [Ang]:                        [  0.000000,  -1.302481,  -0.000000]
+      |<r_e - r_h>| [Ang]:                  0.350519
+      Hole size [Ang]:                      2.433001
+        Cartesian components [Ang]:       [  1.735127,   1.575760,   0.652542]
+      Electron size [Ang]:                  2.239466
+        Cartesian components [Ang]:       [  1.397492,   1.602135,   0.703837]
+      RMS electron-hole separation [Ang]:   3.140065
+        Cartesian components [Ang]:       [  2.084921,   2.143979,   0.957323]
+      Covariance(r_h, r_e) [Ang^2]:         0.598779
+      Correlation coefficient:              0.109896
+      Center-of-mass size [Ang]:            1.741570
+        Cartesian components [Ang]:       [  1.181144,   1.185952,   0.481126]
+
+  Triplet 2 :
+  -------------------------
+    NTOs
+      Leading SVs and energies [a.u.]:
+           0.9824   0.0074   0.0067   0.0018   0.0011   0.0002
+    E(h)  -0.2889  -0.3889  -0.3338  -0.3659  -0.4772  -0.4437 |  -0.2905
+    E(e)   0.0100   0.1557   0.1034   0.0954   0.1118   0.3163 |   0.0124
+    
+      Sum of SVs (Omega):               1.000000
+      Participation ratio (PR_NTO):     1.036053
+      Entanglement entropy (S_HE):      0.161836
+      Nr of entangled states (Z_HE):    1.118710
+      Renormalized S_HE/Z_HE:  0.161836 /  1.118710
+      SV-weighted gap [eV]:             8.240393
+    
+    CT numbers (Mulliken)
+      omega =     1.0000
+      <Phe> =     0.0000
+    
+    Exciton analysis of the transition density matrix
+      Trans. dipole moment [D]:             3.618460
+        Cartesian components [D]:         [  3.618460,   0.000052,   0.000005]
+      <r_h> [Ang]:                        [  0.000002,   0.589088,  -0.000003]
+      <r_e> [Ang]:                        [ -0.000006,   0.882309,  -0.000003]
+      |<r_e - r_h>| [Ang]:                  0.293221
+      Hole size [Ang]:                      2.402514
+        Cartesian components [Ang]:       [  1.704340,   1.562553,   0.652477]
+      Electron size [Ang]:                  2.156258
+        Cartesian components [Ang]:       [  1.843484,   0.891612,   0.675311]
+      RMS electron-hole separation [Ang]:   3.129685
+        Cartesian components [Ang]:       [  2.394969,   1.783994,   0.936173]
+      Covariance(r_h, r_e) [Ang^2]:         0.356285
+      Correlation coefficient:              0.068775
+      Center-of-mass size [Ang]:            1.668389
+        Cartesian components [Ang]:       [  1.310586,   0.918753,   0.470936]
+
+  Triplet 3 :
+  -------------------------
+    NTOs
+      Leading SVs and energies [a.u.]:
+           0.8865   0.1016   0.0063   0.0032   0.0010   0.0006
+    E(h)  -0.2830  -0.3452  -0.4213  -0.3945  -0.4471  -0.4871 |  -0.2911
+    E(e)   0.0199   0.0010   0.1501   0.1796   0.1121   0.2010 |   0.0200
+    
+      Sum of SVs (Omega):               1.000000
+      Participation ratio (PR_NTO):     1.255784
+      Entanglement entropy (S_HE):      0.588673
+      Nr of entangled states (Z_HE):    1.503862
+      Renormalized S_HE/Z_HE:  0.588673 /  1.503862
+      SV-weighted gap [eV]:             8.466620
+    
+    CT numbers (Mulliken)
+      omega =     1.0000
+      <Phe> =     0.0000
+    
+    Exciton analysis of the transition density matrix
+      Trans. dipole moment [D]:             3.770180
+        Cartesian components [D]:         [ -0.000053,   3.770180,  -0.000004]
+      <r_h> [Ang]:                        [ -0.000005,  -0.827252,  -0.000001]
+      <r_e> [Ang]:                        [  0.000007,  -0.701454,  -0.000002]
+      |<r_e - r_h>| [Ang]:                  0.125798
+      Hole size [Ang]:                      2.508518
+        Cartesian components [Ang]:       [  1.857512,   1.554175,   0.653342]
+      Electron size [Ang]:                  2.322628
+        Cartesian components [Ang]:       [  1.710060,   1.420495,   0.672675]
+      RMS electron-hole separation [Ang]:   3.054764
+        Cartesian components [Ang]:       [  2.073746,   2.039138,   0.934388]
+      Covariance(r_h, r_e) [Ang^2]:         1.185753
+      Correlation coefficient:              0.203515
+      Center-of-mass size [Ang]:            1.874751
+        Cartesian components [Ang]:       [  1.453348,   1.086769,   0.470536]
+
+  Triplet 4 :
+  -------------------------
+    NTOs
+      Leading SVs and energies [a.u.]:
+           0.9961   0.0019   0.0010   0.0005   0.0002   0.0001
+    E(h)  -0.3291  -0.4583  -0.4105  -0.3892  -0.4868  -0.3466 |  -0.3296
+    E(e)  -0.0106   0.1295   0.1618   0.7009   0.2563   0.5287 |  -0.0096
+    
+      Sum of SVs (Omega):               1.000000
+      Participation ratio (PR_NTO):     1.007898
+      Entanglement entropy (S_HE):      0.045599
+      Nr of entangled states (Z_HE):    1.032111
+      Renormalized S_HE/Z_HE:  0.045599 /  1.032111
+      SV-weighted gap [eV]:             8.708898
+    
+    CT numbers (Mulliken)
+      omega =     1.0000
+      <Phe> =    -0.0000
+    
+    Exciton analysis of the transition density matrix
+      Trans. dipole moment [D]:             0.000013
+        Cartesian components [D]:         [  0.000001,  -0.000013,   0.000002]
+      <r_h> [Ang]:                        [  0.000003,  -2.233253,   0.000001]
+      <r_e> [Ang]:                        [  0.000000,  -1.655803,   0.000001]
+      |<r_e - r_h>| [Ang]:                  0.577450
+      Hole size [Ang]:                      1.794047
+        Cartesian components [Ang]:       [  1.503016,   0.900385,   0.385815]
+      Electron size [Ang]:                  2.114537
+        Cartesian components [Ang]:       [  1.292325,   1.518260,   0.704306]
+      RMS electron-hole separation [Ang]:   2.786115
+        Cartesian components [Ang]:       [  1.955655,   1.814611,   0.803141]
+      Covariance(r_h, r_e) [Ang^2]:         0.130440
+      Correlation coefficient:              0.034384
+      Center-of-mass size [Ang]:            1.409854
+        Cartesian components [Ang]:       [  1.004208,   0.904468,   0.401486]
+
+  Triplet 5 :
+  -------------------------
+    NTOs
+      Leading SVs and energies [a.u.]:
+           0.7460   0.1542   0.0950   0.0027   0.0011   0.0002
+    E(h)  -0.3197  -0.3385  -0.2921  -0.4265  -0.4666  -0.5053 |  -0.3208
+    E(e)  -0.0088   0.0443   0.0180   0.1474   0.1507   0.9637 |   0.0032
+    
+      Sum of SVs (Omega):               1.000000
+      Participation ratio (PR_NTO):     1.696900
+      Entanglement entropy (S_HE):      1.101314
+      Nr of entangled states (Z_HE):    2.145500
+      Renormalized S_HE/Z_HE:  1.101314 /  2.145500
+      SV-weighted gap [eV]:             8.815807
+    
+    CT numbers (Mulliken)
+      omega =     1.0000
+      <Phe> =    -0.0000
+    
+    Exciton analysis of the transition density matrix
+      Trans. dipole moment [D]:             2.952447
+        Cartesian components [D]:         [ -2.952447,  -0.000020,   0.000005]
+      <r_h> [Ang]:                        [  0.000080,   1.041102,   0.000000]
+      <r_e> [Ang]:                        [  0.000050,   0.163569,  -0.000007]
+      |<r_e - r_h>| [Ang]:                  0.877533
+      Hole size [Ang]:                      2.953040
+        Cartesian components [Ang]:       [  2.564384,   1.308200,   0.658020]
+      Electron size [Ang]:                  2.599912
+        Cartesian components [Ang]:       [  1.978191,   1.540581,   0.687684]
+      RMS electron-hole separation [Ang]:   3.437955
+        Cartesian components [Ang]:       [  2.373539,   2.299088,   0.948703]
+      Covariance(r_h, r_e) [Ang^2]:         2.215256
+      Correlation coefficient:              0.288533
+      Center-of-mass size [Ang]:            2.231059
+        Cartesian components [Ang]:       [  1.958629,   0.955748,   0.477431]
+
+  Triplet 6 :
+  -------------------------
+    NTOs
+      Leading SVs and energies [a.u.]:
+           0.6995   0.2780   0.0136   0.0054   0.0024   0.0002
+    E(h)  -0.3348  -0.3127  -0.2922  -0.4619  -0.4268  -0.5248 |  -0.3293
+    E(e)  -0.0103   0.0323   0.1398   0.1642   0.1159   0.6944 |   0.0056
+    
+      Sum of SVs (Omega):               1.000000
+      Participation ratio (PR_NTO):     1.764385
+      Entanglement entropy (S_HE):      1.035551
+      Nr of entangled states (Z_HE):    2.049897
+      Renormalized S_HE/Z_HE:  1.035551 /  2.049897
+      SV-weighted gap [eV]:             9.113713
+    
+    CT numbers (Mulliken)
+      omega =     1.0000
+      <Phe> =     0.0000
+    
+    Exciton analysis of the transition density matrix
+      Trans. dipole moment [D]:             0.866508
+        Cartesian components [D]:         [ -0.000064,   0.866508,   0.000005]
+      <r_h> [Ang]:                        [ -0.000079,   0.909046,   0.000002]
+      <r_e> [Ang]:                        [ -0.000049,   0.151993,  -0.000007]
+      |<r_e - r_h>| [Ang]:                  0.757053
+      Hole size [Ang]:                      2.831110
+        Cartesian components [Ang]:       [  2.526286,   1.098341,   0.653230]
+      Electron size [Ang]:                  2.593128
+        Cartesian components [Ang]:       [  1.996159,   1.508438,   0.681379]
+      RMS electron-hole separation [Ang]:   3.208521
+        Cartesian components [Ang]:       [  2.378370,   1.937379,   0.940492]
+      Covariance(r_h, r_e) [Ang^2]:         2.509008
+      Correlation coefficient:              0.341760
+      Center-of-mass size [Ang]:            2.222471
+        Cartesian components [Ang]:       [  1.941449,   0.972518,   0.473668]
+
+  Singlet 1 :
+  -------------------------
+    NTOs
+      Leading SVs and energies [a.u.]:
+           0.9516   0.0286   0.0164   0.0008   0.0007   0.0005
+    E(h)  -0.2812  -0.3349  -0.3808  -0.4540  -0.3539  -0.4321 |  -0.2850
+    E(e)  -0.0165   0.0123   0.0258   0.1544   0.4331   0.1792 |  -0.0137
+    
+      Sum of SVs (Omega):               1.000000
+      Participation ratio (PR_NTO):     1.102962
+      Entanglement entropy (S_HE):      0.351504
+      Nr of entangled states (Z_HE):    1.275890
+      Renormalized S_HE/Z_HE:  0.351504 /  1.275890
+      SV-weighted gap [eV]:             7.382531
+    
+    CT numbers (Mulliken)
+      omega =     1.0000
+      <Phe> =    -0.0000
+    
+    Exciton analysis of the transition density matrix
+      Trans. dipole moment [D]:             0.518660
+        Cartesian components [D]:         [ -0.518660,   0.000002,  -0.000000]
+      <r_h> [Ang]:                        [ -0.000002,  -0.428104,  -0.000002]
+      <r_e> [Ang]:                        [  0.000001,  -0.451028,  -0.000003]
+      |<r_e - r_h>| [Ang]:                  0.022924
+      Hole size [Ang]:                      2.506697
+        Cartesian components [Ang]:       [  1.718602,   1.704665,   0.651196]
+      Electron size [Ang]:                  2.505059
+        Cartesian components [Ang]:       [  1.727788,   1.674669,   0.696816]
+      RMS electron-hole separation [Ang]:   3.281146
+        Cartesian components [Ang]:       [  2.264339,   2.176123,   0.950353]
+      Covariance(r_h, r_e) [Ang^2]:         0.896730
+      Correlation coefficient:              0.142805
+      Center-of-mass size [Ang]:            1.894222
+        Cartesian components [Ang]:       [  1.299082,   1.292847,   0.478551]
+
+  Singlet 2 :
+  -------------------------
+    NTOs
+      Leading SVs and energies [a.u.]:
+           0.9892   0.0090   0.0013   0.0002   0.0001   0.0001
+    E(h)  -0.3291  -0.3863  -0.4659  -0.4856  -0.3751  -0.3600 |  -0.3298
+    E(e)  -0.0136   0.0525   0.1149   0.1578   0.1539   0.5829 |  -0.0127
+    
+      Sum of SVs (Omega):               1.000000
+      Participation ratio (PR_NTO):     1.021895
+      Entanglement entropy (S_HE):      0.096157
+      Nr of entangled states (Z_HE):    1.068922
+      Renormalized S_HE/Z_HE:  0.096157 /  1.068922
+      SV-weighted gap [eV]:             8.629599
+    
+    CT numbers (Mulliken)
+      omega =     1.0000
+      <Phe> =     0.0000
+    
+    Exciton analysis of the transition density matrix
+      Trans. dipole moment [D]:             0.000006
+        Cartesian components [D]:         [ -0.000002,   0.000003,   0.000004]
+      <r_h> [Ang]:                        [ -0.000001,  -2.230135,   0.000001]
+      <r_e> [Ang]:                        [  0.000002,  -1.508847,   0.000000]
+      |<r_e - r_h>| [Ang]:                  0.721288
+      Hole size [Ang]:                      1.795514
+        Cartesian components [Ang]:       [  1.502062,   0.904792,   0.386043]
+      Electron size [Ang]:                  2.158566
+        Cartesian components [Ang]:       [  1.334312,   1.543734,   0.704205]
+      RMS electron-hole separation [Ang]:   2.815493
+        Cartesian components [Ang]:       [  1.917236,   1.899153,   0.802760]
+      Covariance(r_h, r_e) [Ang^2]:         0.238267
+      Correlation coefficient:              0.061477
+      Center-of-mass size [Ang]:            1.445667
+        Cartesian components [Ang]:       [  1.048495,   0.910632,   0.401698]
+
+  Singlet 3 :
+  -------------------------
+    NTOs
+      Leading SVs and energies [a.u.]:
+           0.8266   0.1441   0.0242   0.0026   0.0020   0.0002
+    E(h)  -0.3323  -0.3337  -0.3912  -0.3715  -0.4183  -0.6794 |  -0.3343
+    E(e)  -0.0166   0.0215   0.0320   0.1577   0.1540   0.3184 |  -0.0089
+    
+      Sum of SVs (Omega):               1.000000
+      Participation ratio (PR_NTO):     1.419199
+      Entanglement entropy (S_HE):      0.806854
+      Nr of entangled states (Z_HE):    1.749393
+      Renormalized S_HE/Z_HE:  0.806854 /  1.749393
+      SV-weighted gap [eV]:             8.856207
+    
+    CT numbers (Mulliken)
+      omega =     1.0000
+      <Phe> =     0.0000
+    
+    Exciton analysis of the transition density matrix
+      Trans. dipole moment [D]:             0.037996
+        Cartesian components [D]:         [ -0.000000,  -0.000014,   0.037996]
+      <r_h> [Ang]:                        [  0.000017,   0.138916,  -0.000003]
+      <r_e> [Ang]:                        [  0.000005,  -0.418530,  -0.000004]
+      |<r_e - r_h>| [Ang]:                  0.557445
+      Hole size [Ang]:                      2.582179
+        Cartesian components [Ang]:       [  1.822375,   1.787389,   0.389662]
+      Electron size [Ang]:                  2.523424
+        Cartesian components [Ang]:       [  1.769714,   1.660641,   0.691410]
+      RMS electron-hole separation [Ang]:   3.054695
+        Cartesian components [Ang]:       [  1.921966,   2.237858,   0.793224]
+      Covariance(r_h, r_e) [Ang^2]:         2.007449
+      Correlation coefficient:              0.308083
+      Center-of-mass size [Ang]:            2.064595
+        Cartesian components [Ang]:       [  1.517558,   1.342360,   0.397041]
+
+  Singlet 4 :
+  -------------------------
+    NTOs
+      Leading SVs and energies [a.u.]:
+           0.8124   0.1754   0.0107   0.0011   0.0001   0.0001
+    E(h)  -0.3326  -0.3390  -0.3883  -0.4533  -0.6818  -0.4667 |  -0.3345
+    E(e)  -0.0144   0.0225   0.0206   0.1725   0.3392   1.0414 |  -0.0071
+    
+      Sum of SVs (Omega):               1.000000
+      Participation ratio (PR_NTO):     1.447474
+      Entanglement entropy (S_HE):      0.770434
+      Nr of entangled states (Z_HE):    1.705783
+      Renormalized S_HE/Z_HE:  0.770434 /  1.705783
+      SV-weighted gap [eV]:             8.908224
+    
+    CT numbers (Mulliken)
+      omega =     1.0000
+      <Phe> =     0.0000
+    
+    Exciton analysis of the transition density matrix
+      Trans. dipole moment [D]:             0.000029
+        Cartesian components [D]:         [ -0.000014,   0.000025,  -0.000005]
+      <r_h> [Ang]:                        [ -0.000011,   0.338660,  -0.000002]
+      <r_e> [Ang]:                        [ -0.000004,  -0.217066,  -0.000004]
+      |<r_e - r_h>| [Ang]:                  0.555725
+      Hole size [Ang]:                      2.563382
+        Cartesian components [Ang]:       [  2.177377,   1.295760,   0.388535]
+      Electron size [Ang]:                  2.537587
+        Cartesian components [Ang]:       [  1.843776,   1.601786,   0.688564]
+      RMS electron-hole separation [Ang]:   3.043608
+        Cartesian components [Ang]:       [  2.120750,   2.035113,   0.790116]
+      Covariance(r_h, r_e) [Ang^2]:         2.027778
+      Correlation coefficient:              0.311735
+      Center-of-mass size [Ang]:            2.065541
+        Cartesian components [Ang]:       [  1.716347,   1.078954,   0.395562]
+
+  Singlet 5 :
+  -------------------------
+    NTOs
+      Leading SVs and energies [a.u.]:
+           0.9095   0.0645   0.0046   0.0040   0.0030   0.0029
+    E(h)  -0.2813  -0.3615  -0.3992  -0.3527  -0.3829  -0.3784 |  -0.2904
+    E(e)   0.0103   0.0273   0.3188   0.0570   0.3314   0.3668 |   0.0190
+    
+      Sum of SVs (Omega):               1.000000
+      Participation ratio (PR_NTO):     1.202801
+      Entanglement entropy (S_HE):      0.611305
+      Nr of entangled states (Z_HE):    1.527640
+      Renormalized S_HE/Z_HE:  0.611305 /  1.527640
+      SV-weighted gap [eV]:             8.419009
+    
+    CT numbers (Mulliken)
+      omega =     1.0000
+      <Phe> =    -0.0000
+    
+    Exciton analysis of the transition density matrix
+      Trans. dipole moment [D]:             1.644793
+        Cartesian components [D]:         [  1.644793,   0.000003,   0.000019]
+      <r_h> [Ang]:                        [ -0.000003,  -0.523631,  -0.000008]
+      <r_e> [Ang]:                        [  0.000000,   0.110243,  -0.000002]
+      |<r_e - r_h>| [Ang]:                  0.633873
+      Hole size [Ang]:                      2.478821
+        Cartesian components [Ang]:       [  1.711483,   1.672340,   0.647034]
+      Electron size [Ang]:                  2.370023
+        Cartesian components [Ang]:       [  1.654573,   1.552255,   0.685492]
+      RMS electron-hole separation [Ang]:   3.479988
+        Cartesian components [Ang]:       [  2.326484,   2.411185,   0.940200]
+      Covariance(r_h, r_e) [Ang^2]:         0.026519
+      Correlation coefficient:              0.004514
+      Center-of-mass size [Ang]:            1.718619
+        Cartesian components [Ang]:       [  1.216660,   1.118081,   0.472528]
+
+  Singlet 6 :
+  -------------------------
+    NTOs
+      Leading SVs and energies [a.u.]:
+           0.6828   0.1515   0.1510   0.0127   0.0010   0.0004
+    E(h)  -0.3326  -0.3865  -0.3285  -0.3402  -0.4644  -0.5658 |  -0.3406
+    E(e)   0.0109  -0.0130   0.0211   0.1527   0.1869   0.2381 |   0.0113
+    
+      Sum of SVs (Omega):               1.000000
+      Participation ratio (PR_NTO):     1.952529
+      Entanglement entropy (S_HE):      1.303167
+      Nr of entangled states (Z_HE):    2.467699
+      Renormalized S_HE/Z_HE:  1.303167 /  2.467699
+      SV-weighted gap [eV]:             9.574895
+    
+    CT numbers (Mulliken)
+      omega =     1.0000
+      <Phe> =     0.0000
+    
+    Exciton analysis of the transition density matrix
+      Trans. dipole moment [D]:             0.192635
+        Cartesian components [D]:         [  0.000146,  -0.000033,  -0.192635]
+      <r_h> [Ang]:                        [ -0.000165,  -0.197153,   0.000001]
+      <r_e> [Ang]:                        [  0.000090,  -0.024280,   0.000001]
+      |<r_e - r_h>| [Ang]:                  0.172873
+      Hole size [Ang]:                      2.633709
+        Cartesian components [Ang]:       [  1.539497,   2.100860,   0.390848]
+      Electron size [Ang]:                  2.382254
+        Cartesian components [Ang]:       [  1.639432,   1.588524,   0.681169]
+      RMS electron-hole separation [Ang]:   2.838361
+        Cartesian components [Ang]:       [  1.949638,   1.907755,   0.784647]
+      Covariance(r_h, r_e) [Ang^2]:         2.292577
+      Correlation coefficient:              0.365400
+      Center-of-mass size [Ang]:            2.073446
+        Cartesian components [Ang]:       [  1.256432,   1.601905,   0.393012]
+
+  ----------------------------------------------------------------------------
+                              SA-NTO Decomposition
+  ----------------------------------------------------------------------------
+
+
+  Triplet 1 :
+  -------------------------
+    Decomposition into state-averaged NTOs
+      H- 0 -> L+ 0:  0.6434 ( 82.8%)
+      H- 0 -> L+ 1: -0.2190 (  9.6%)
+      H- 3 -> L+ 0:  0.1370 (  3.8%)
+                     omega = 100.0%
+
+  Triplet 2 :
+  -------------------------
+    Decomposition into state-averaged NTOs
+      H- 0 -> L+ 1:  0.6068 ( 73.6%)
+      H- 0 -> L+ 0:  0.2255 ( 10.2%)
+      H- 3 -> L+ 1: -0.2155 (  9.3%)
+      H- 3 -> L+ 0: -0.1303 (  3.4%)
+                     omega = 100.0%
+
+  Triplet 3 :
+  -------------------------
+    Decomposition into state-averaged NTOs
+      H- 0 -> L+ 2:  0.6400 ( 81.9%)
+      H- 4 -> L+ 0:  0.1927 (  7.4%)
+      H- 3 -> L+ 2:  0.1544 (  4.8%)
+      H- 7 -> L+ 0: -0.0884 (  1.6%)
+      H- 0 -> L+ 4:  0.0877 (  1.5%)
+                     omega = 100.0%
+
+  Triplet 4 :
+  -------------------------
+    Decomposition into state-averaged NTOs
+      H- 1 -> L+ 0:  0.6533 ( 85.4%)
+      H- 1 -> L+ 1: -0.2343 ( 11.0%)
+      H- 1 -> L+ 3:  0.1245 (  3.1%)
+                     omega = 100.0%
+
+  Triplet 5 :
+  -------------------------
+    Decomposition into state-averaged NTOs
+      H- 3 -> L+ 0:  0.5759 ( 66.3%)
+      H- 4 -> L+ 2:  0.2470 ( 12.2%)
+      H- 0 -> L+ 1:  0.1885 (  7.1%)
+      H- 3 -> L+ 1:  0.1651 (  5.5%)
+      H- 4 -> L+ 4: -0.1101 (  2.4%)
+      H- 3 -> L+ 3: -0.1026 (  2.1%)
+      H- 8 -> L+ 1: -0.0727 (  1.1%)
+                     omega = 100.0%
+
+  Triplet 6 :
+  -------------------------
+    Decomposition into state-averaged NTOs
+      H- 4 -> L+ 0:  0.5473 ( 59.9%)
+      H- 3 -> L+ 2:  0.2824 ( 15.9%)
+      H- 0 -> L+ 2: -0.2118 (  9.0%)
+      H- 4 -> L+ 1:  0.2099 (  8.8%)
+      H- 3 -> L+ 4: -0.1313 (  3.4%)
+                     omega = 100.0%
+
+  Singlet 1 :
+  -------------------------
+    Decomposition into state-averaged NTOs
+      H- 0 -> L+ 0:  0.6817 ( 92.9%)
+      H- 3 -> L+ 1: -0.1088 (  2.4%)
+      H- 0 -> L+ 1:  0.0998 (  2.0%)
+      H- 7 -> L+ 2: -0.0768 (  1.2%)
+                     omega = 100.0%
+
+  Singlet 2 :
+  -------------------------
+    Decomposition into state-averaged NTOs
+      H- 1 -> L+ 0:  0.6595 ( 87.0%)
+      H- 1 -> L+ 1: -0.2283 ( 10.4%)
+      H- 1 -> L+ 3:  0.0859 (  1.5%)
+                     omega = 100.0%
+
+  Singlet 3 :
+  -------------------------
+    Decomposition into state-averaged NTOs
+      H- 2 -> L+ 0:  0.6355 ( 80.8%)
+      H- 5 -> L+ 2:  0.2647 ( 14.0%)
+      H- 6 -> L+ 1:  0.0933 (  1.7%)
+      H- 2 -> L+ 1:  0.0821 (  1.3%)
+                     omega = 100.0%
+
+  Singlet 4 :
+  -------------------------
+    Decomposition into state-averaged NTOs
+      H- 5 -> L+ 0:  0.6225 ( 77.5%)
+      H- 2 -> L+ 2:  0.2765 ( 15.3%)
+      H- 5 -> L+ 1:  0.1165 (  2.7%)
+      H- 9 -> L+ 2:  0.0837 (  1.4%)
+                     omega = 100.0%
+
+  Singlet 5 :
+  -------------------------
+    Decomposition into state-averaged NTOs
+      H- 0 -> L+ 1:  0.6661 ( 88.7%)
+      H- 4 -> L+ 2:  0.1556 (  4.8%)
+      H- 0 -> L+ 0: -0.0948 (  1.8%)
+      H-10 -> L+ 2:  0.0734 (  1.1%)
+                     omega = 100.0%
+
+  Singlet 6 :
+  -------------------------
+    Decomposition into state-averaged NTOs
+      H- 2 -> L+ 1:  0.5752 ( 66.2%)
+      H- 6 -> L+ 0:  0.2704 ( 14.6%)
+      H- 1 -> L+ 2: -0.2679 ( 14.3%)
+      H- 5 -> L+ 4: -0.0717 (  1.0%)
+                     omega = 100.0%
+
+================================================================================
+ 
+ --------------------------------------------------------------
+ 
+                    Orbital Energies (a.u.)
+ --------------------------------------------------------------
+ 
+ Alpha MOs
+ -- Occupied --
+-14.5053 -14.4413 -14.4413 -14.3988 -14.3988 -14.3981 -14.3981 -14.3975
+-14.3975 -10.3994 -10.3974 -10.3973 -10.3907 -10.3906 -10.3468  -1.1736
+ -1.1035  -1.0901  -1.0454  -1.0253  -1.0012  -0.9708  -0.9687  -0.9393
+ -0.7913  -0.7799  -0.7737  -0.6903  -0.6789  -0.6758  -0.6680  -0.6272
+ -0.6010  -0.5920  -0.5791  -0.5528  -0.5411  -0.5162  -0.5052  -0.5008
+ -0.4502  -0.4268  -0.4110  -0.4037  -0.3982  -0.3839  -0.3335  -0.3320
+ -0.3314  -0.3273  -0.3195  -0.2811
+ -- Virtual --
+ -0.0186   0.0113   0.0180   0.1001   0.1006   0.1367   0.1455   0.1464
+  0.1508   0.1523   0.2259   0.2261   0.2560   0.2617   0.2646   0.2905
+  0.3018   0.3527   0.3626   0.3696   0.3761   0.3825   0.4014   0.4039
+  0.4263   0.4599   0.4608   0.4797   0.4913   0.5081   0.5107   0.5130
+  0.5216   0.5555   0.5579   0.5619   0.5698   0.5853   0.5887   0.6003
+  0.6073   0.6161   0.6288   0.6345   0.6505   0.6650   0.6959   0.6996
+  0.7574   0.7621   0.7966   0.8036   0.8162   0.8175   0.8177   0.8505
+  0.8532   0.8697   0.8722   0.8836   0.8848   0.8994   0.9054   0.9341
+  0.9476   0.9676   0.9737   0.9870   1.0073   1.0142   1.0178   1.0206
+  1.0309   1.0553   1.0788   1.0910   1.1037   1.1073   1.1173   1.1184
+  1.1398   1.1416   1.1498   1.1735   1.1833   1.1954   1.2030   1.2288
+  1.2425   1.2635   1.2706   1.3058   1.3367   1.3513   1.3628   1.3686
+  1.3718   1.4038   1.4721   1.5408   1.5515   1.5578   1.5625   1.5672
+  1.5763   1.5955   1.6057   1.6800   1.6861   1.7006   1.7082   1.7114
+  1.7150   1.7212   1.7398   1.7605   1.7717   1.7839   1.8047   1.8100
+  1.8303   1.8369   1.9363   1.9370   1.9797   1.9965   2.0349   2.0377
+  2.0409   2.0686   2.0802   2.0871   2.1015   2.1312   2.1328   2.1421
+  2.1609   2.1692   2.2097   2.2280   2.2395   2.2542   2.2602   2.2841
+  2.2965   2.3087   2.3091   2.3129   2.3256   2.3914   2.4142   2.4938
+  2.5231   2.5246   2.5333   2.5756   2.5821   2.5859   2.5910   2.5974
+  2.6177   2.6393   2.6401   2.6959   2.7190   2.7259   2.7572   2.7607
+  2.7763   2.7897   2.8189   2.8309   2.8739   2.9860   3.0016   3.0353
+  3.0507   3.0740   3.3609   3.3984   3.4393   3.4770   3.4814
+ --------------------------------------------------------------
+ 
+ -----------------------------------------------------------------
+                    Cartesian Multipole Moments
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                 0.0000
+    Dipole Moment (Debye)
+         X       0.0000      Y       3.4662      Z       0.0000
+       Tot       3.4662
+    Quadrupole Moments (Debye-Ang)
+        XX     -64.4517     XY      -0.0000     YY     -83.9949
+        XZ      -0.0001     YZ       0.0001     ZZ     -83.1164
+    Octopole Moments (Debye-Ang^2)
+       XXX       0.0001    XXY      97.7184    XYY      -0.0000
+       YYY      13.5045    XXZ       0.0009    XYZ      -0.0003
+       YYZ       0.0003    XZZ       0.0000    YZZ       0.2087
+       ZZZ       0.0000
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -1370.7457   XXXY       0.0000   XXYY    -466.2630
+      XYYY       0.0000   YYYY   -1260.9953   XXXZ      -0.0033
+      XXYZ       0.0016   XYYZ      -0.0009   YYYZ       0.0009
+      XXZZ    -361.7897   XYZZ      -0.0000   YYZZ    -248.8779
+      XZZZ      -0.0001   YZZZ       0.0001   ZZZZ     -74.9727
+ -----------------------------------------------------------------
+ -----------------------------------------------------------------
+                 TDA Excited-State Multipoles, State    1   
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                 0.0000
+    Dipole Moment (Debye)
+         X      -0.0000      Y       5.1498      Z       0.0000
+       Tot       5.1498
+    Quadrupole Moments (Debye-Ang)
+        XX     -59.3714     XY       0.0000     YY     -88.1931
+        XZ      -0.0001     YZ       0.0001     ZZ     -83.4506
+    Octopole Moments (Debye-Ang^2)
+       XXX       0.0001    XXY      90.3305    XYY      -0.0000
+       YYY      36.3708    XXZ       0.0009    XYZ      -0.0003
+       YYZ       0.0003    XZZ      -0.0000    YZZ       1.8789
+       ZZZ       0.0000
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -1353.1363   XXXY       0.0000   XXYY    -457.0237
+      XYYY       0.0000   YYYY   -1340.7320   XXXZ      -0.0033
+      XXYZ       0.0016   XYYZ      -0.0009   YYYZ       0.0010
+      XXZZ    -360.0708   XYZZ      -0.0000   YYZZ    -253.7170
+      XZZZ      -0.0001   YZZZ       0.0001   ZZZZ     -76.0511
+ -----------------------------------------------------------------
+ -----------------------------------------------------------------
+                 TDA Excited-State Multipoles, State    2   
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                 0.0000
+    Dipole Moment (Debye)
+         X      -0.0000      Y       3.5763      Z       0.0000
+       Tot       3.5763
+    Quadrupole Moments (Debye-Ang)
+        XX     -64.6037     XY       0.0000     YY     -83.6049
+        XZ      -0.0002     YZ       0.0001     ZZ     -83.4118
+    Octopole Moments (Debye-Ang^2)
+       XXX       0.0000    XXY      82.1908    XYY      -0.0000
+       YYY      22.2943    XXZ       0.0009    XYZ      -0.0003
+       YYZ       0.0003    XZZ      -0.0000    YZZ       0.7440
+       ZZZ       0.0000
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -1416.4488   XXXY       0.0000   XXYY    -471.8201
+      XYYY       0.0000   YYYY   -1285.4439   XXXZ      -0.0034
+      XXYZ       0.0017   XYYZ      -0.0009   YYYZ       0.0009
+      XXZZ    -362.6242   XYZZ      -0.0000   YYZZ    -250.7010
+      XZZZ      -0.0002   YZZZ       0.0001   ZZZZ     -75.9702
+ -----------------------------------------------------------------
+ -----------------------------------------------------------------
+                 TDA Excited-State Multipoles, State    3   
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                 0.0000
+    Dipole Moment (Debye)
+         X       0.0000      Y       2.0578      Z       0.0000
+       Tot       2.0578
+    Quadrupole Moments (Debye-Ang)
+        XX     -66.8228     XY       0.0001     YY     -78.1583
+        XZ      -0.0002     YZ       0.0001     ZZ     -83.2620
+    Octopole Moments (Debye-Ang^2)
+       XXX       0.0006    XXY      87.5707    XYY       0.0001
+       YYY       9.0091    XXZ       0.0009    XYZ      -0.0003
+       YYZ       0.0003    XZZ       0.0000    YZZ      -0.5999
+       ZZZ       0.0000
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -1424.3262   XXXY       0.0011   XXYY    -470.0293
+      XYYY       0.0003   YYYY   -1222.8789   XXXZ      -0.0035
+      XXYZ       0.0017   XYYZ      -0.0009   YYYZ       0.0008
+      XXZZ    -362.7534   XYZZ       0.0000   YYZZ    -246.7154
+      XZZZ      -0.0002   YZZZ       0.0001   ZZZZ     -75.6063
+ -----------------------------------------------------------------
+ -----------------------------------------------------------------
+                 TDA Excited-State Multipoles, State    4   
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                 0.0000
+    Dipole Moment (Debye)
+         X      -0.0001      Y       2.8620      Z       0.0000
+       Tot       2.8620
+    Quadrupole Moments (Debye-Ang)
+        XX     -61.9249     XY      -0.0001     YY     -81.1612
+        XZ      -0.0001     YZ       0.0001     ZZ     -83.2396
+    Octopole Moments (Debye-Ang^2)
+       XXX      -0.0006    XXY      91.3076    XYY      -0.0002
+       YYY       7.4859    XXZ       0.0009    XYZ      -0.0003
+       YYZ       0.0003    XZZ      -0.0000    YZZ       0.0058
+       ZZZ       0.0000
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -1360.3935   XXXY      -0.0011   XXYY    -464.5128
+      XYYY      -0.0003   YYYY   -1242.2486   XXXZ      -0.0034
+      XXYZ       0.0017   XYYZ      -0.0009   YYYZ       0.0009
+      XXZZ    -360.8704   XYZZ      -0.0001   YYZZ    -247.5169
+      XZZZ      -0.0001   YZZZ       0.0001   ZZZZ     -75.5479
+ -----------------------------------------------------------------
+ -----------------------------------------------------------------
+                 TDA Excited-State Multipoles, State    5   
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                 0.0000
+    Dipole Moment (Debye)
+         X       0.0000      Y       0.6926      Z       0.0000
+       Tot       0.6926
+    Quadrupole Moments (Debye-Ang)
+        XX     -61.6228     XY      -0.0000     YY     -80.3862
+        XZ      -0.0001     YZ       0.0001     ZZ     -84.7841
+    Octopole Moments (Debye-Ang^2)
+       XXX       0.0001    XXY      75.2794    XYY       0.0001
+       YYY       8.2677    XXZ       0.0009    XYZ      -0.0003
+       YYZ       0.0003    XZZ       0.0000    YZZ       2.9995
+       ZZZ       0.0000
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -1379.0841   XXXY      -0.0000   XXYY    -418.5675
+      XYYY      -0.0002   YYYY   -1279.5826   XXXZ      -0.0034
+      XXYZ       0.0015   XYYZ      -0.0009   YYYZ       0.0010
+      XXZZ    -363.7555   XYZZ      -0.0000   YYZZ    -258.4417
+      XZZZ      -0.0001   YZZZ       0.0001   ZZZZ     -77.7164
+ -----------------------------------------------------------------
+ -----------------------------------------------------------------
+                 TDA Excited-State Multipoles, State    6   
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                 0.0000
+    Dipole Moment (Debye)
+         X      -0.0000      Y       0.0017      Z       0.0000
+       Tot       0.0017
+    Quadrupole Moments (Debye-Ang)
+        XX     -62.1663     XY       0.0000     YY     -78.5557
+        XZ      -0.0001     YZ       0.0001     ZZ     -84.7825
+    Octopole Moments (Debye-Ang^2)
+       XXX      -0.0000    XXY      74.4429    XYY      -0.0001
+       YYY       1.6851    XXZ       0.0009    XYZ      -0.0003
+       YYZ       0.0003    XZZ      -0.0000    YZZ       2.6413
+       ZZZ       0.0000
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -1383.7358   XXXY      -0.0000   XXYY    -418.2794
+      XYYY       0.0001   YYYY   -1260.2276   XXXZ      -0.0034
+      XXYZ       0.0016   XYYZ      -0.0009   YYYZ       0.0010
+      XXZZ    -364.0605   XYZZ      -0.0000   YYZZ    -257.3787
+      XZZZ      -0.0001   YZZZ       0.0001   ZZZZ     -77.7059
+ -----------------------------------------------------------------
+ -----------------------------------------------------------------
+                 TDA Excited-State Multipoles, State    7   
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                 0.0000
+    Dipole Moment (Debye)
+         X       0.0001      Y       7.6812      Z       0.0001
+       Tot       7.6812
+    Quadrupole Moments (Debye-Ang)
+        XX     -51.6616     XY       0.0003     YY     -82.0970
+        XZ      -0.0002     YZ       0.0001     ZZ     -83.3082
+    Octopole Moments (Debye-Ang^2)
+       XXX       0.0024    XXY     123.8262    XYY       0.0006
+       YYY      35.5001    XXZ       0.0012    XYZ      -0.0004
+       YYZ       0.0003    XZZ       0.0001    YZZ       2.2913
+       ZZZ       0.0001
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -1178.7430   XXXY       0.0042   XXYY    -418.0490
+      XYYY       0.0013   YYYY   -1273.4261   XXXZ      -0.0038
+      XXYZ       0.0018   XYYZ      -0.0009   YYYZ       0.0009
+      XXZZ    -356.7166   XYZZ       0.0002   YYZZ    -249.0818
+      XZZZ      -0.0002   YZZZ       0.0001   ZZZZ     -75.7475
+ -----------------------------------------------------------------
+ -----------------------------------------------------------------
+                 TDA Excited-State Multipoles, State    8   
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                 0.0000
+    Dipole Moment (Debye)
+         X      -0.0001      Y       7.1025      Z       0.0001
+       Tot       7.1025
+    Quadrupole Moments (Debye-Ang)
+        XX     -52.9361     XY      -0.0004     YY     -85.2715
+        XZ      -0.0002     YZ       0.0002     ZZ     -83.2969
+    Octopole Moments (Debye-Ang^2)
+       XXX      -0.0023    XXY     119.3687    XYY      -0.0006
+       YYY      35.8667    XXZ       0.0011    XYZ      -0.0004
+       YYZ       0.0004    XZZ      -0.0001    YZZ       1.9650
+       ZZZ       0.0001
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -1196.5151   XXXY      -0.0042   XXYY    -429.7672
+      XYYY      -0.0013   YYYY   -1286.0477   XXXZ      -0.0038
+      XXYZ       0.0019   XYYZ      -0.0009   YYYZ       0.0011
+      XXZZ    -357.1899   XYZZ      -0.0002   YYZZ    -250.2053
+      XZZZ      -0.0002   YZZZ       0.0002   ZZZZ     -75.7067
+ -----------------------------------------------------------------
+ -----------------------------------------------------------------
+                 TDA Excited-State Multipoles, State    9   
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                 0.0000
+    Dipole Moment (Debye)
+         X       0.0001      Y       6.1437      Z       0.0000
+       Tot       6.1437
+    Quadrupole Moments (Debye-Ang)
+        XX     -63.5431     XY      -0.0000     YY     -82.6445
+        XZ      -0.0002     YZ       0.0001     ZZ     -84.6833
+    Octopole Moments (Debye-Ang^2)
+       XXX       0.0005    XXY      82.3167    XYY      -0.0000
+       YYY      35.3813    XXZ       0.0009    XYZ      -0.0003
+       YYZ       0.0003    XZZ       0.0000    YZZ       1.6760
+       ZZZ       0.0000
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -1388.6209   XXXY      -0.0005   XXYY    -469.2421
+      XYYY       0.0000   YYYY   -1251.1757   XXXZ      -0.0035
+      XXYZ       0.0017   XYYZ      -0.0009   YYYZ       0.0009
+      XXZZ    -366.2707   XYZZ      -0.0000   YYZZ    -253.9767
+      XZZZ      -0.0002   YZZZ       0.0001   ZZZZ     -77.4840
+ -----------------------------------------------------------------
+ -----------------------------------------------------------------
+                 TDA Excited-State Multipoles, State   10   
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                 0.0000
+    Dipole Moment (Debye)
+         X      -0.0000      Y       6.1355      Z       0.0000
+       Tot       6.1355
+    Quadrupole Moments (Debye-Ang)
+        XX     -58.0083     XY      -0.0001     YY     -87.9295
+        XZ      -0.0002     YZ       0.0001     ZZ     -84.6686
+    Octopole Moments (Debye-Ang^2)
+       XXX       0.0000    XXY      78.4218    XYY      -0.0002
+       YYY      42.5859    XXZ       0.0010    XYZ      -0.0003
+       YYZ       0.0003    XZZ       0.0000    YZZ       1.2386
+       ZZZ       0.0001
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -1335.7284   XXXY      -0.0000   XXYY    -480.0784
+      XYYY      -0.0005   YYYY   -1300.0599   XXXZ      -0.0033
+      XXYZ       0.0017   XYYZ      -0.0009   YYYZ       0.0009
+      XXZZ    -365.6268   XYZZ      -0.0000   YYZZ    -254.2802
+      XZZZ      -0.0002   YZZZ       0.0001   ZZZZ     -77.4479
+ -----------------------------------------------------------------
+ -----------------------------------------------------------------
+                 TDA Excited-State Multipoles, State   11   
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                 0.0000
+    Dipole Moment (Debye)
+         X      -0.0000      Y       0.4216      Z       0.0000
+       Tot       0.4216
+    Quadrupole Moments (Debye-Ang)
+        XX     -63.5315     XY       0.0000     YY     -80.8764
+        XZ      -0.0001     YZ       0.0001     ZZ     -83.3626
+    Octopole Moments (Debye-Ang^2)
+       XXX       0.0000    XXY      86.9728    XYY      -0.0000
+       YYY       5.1727    XXZ       0.0008    XYZ      -0.0001
+       YYZ       0.0002    XZZ      -0.0000    YZZ      -0.9945
+       ZZZ       0.0000
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -1388.5162   XXXY       0.0002   XXYY    -461.7170
+      XYYY       0.0001   YYYY   -1251.0595   XXXZ      -0.0028
+      XXYZ       0.0017   XYYZ      -0.0009   YYYZ       0.0008
+      XXZZ    -361.4140   XYZZ       0.0000   YYZZ    -248.5619
+      XZZZ      -0.0001   YZZZ       0.0001   ZZZZ     -75.7873
+ -----------------------------------------------------------------
+ -----------------------------------------------------------------
+                 TDA Excited-State Multipoles, State   12   
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                 0.0000
+    Dipole Moment (Debye)
+         X      -0.0012      Y       2.6359      Z       0.0000
+       Tot       2.6359
+    Quadrupole Moments (Debye-Ang)
+        XX     -65.9776     XY      -0.0003     YY     -74.7320
+        XZ      -0.0002     YZ       0.0001     ZZ     -84.6113
+    Octopole Moments (Debye-Ang^2)
+       XXX      -0.0087    XXY      86.4646    XYY      -0.0033
+       YYY       9.8720    XXZ       0.0010    XYZ      -0.0005
+       YYZ       0.0004    XZZ      -0.0003    YZZ       0.3491
+       ZZZ       0.0000
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -1403.8975   XXXY      -0.0052   XXYY    -448.8568
+      XYYY       0.0011   YYYY   -1178.7488   XXXZ      -0.0039
+      XXYZ       0.0016   XYYZ      -0.0009   YYYZ       0.0009
+      XXZZ    -365.4941   XYZZ      -0.0003   YYZZ    -251.3731
+      XZZZ      -0.0002   YZZZ       0.0001   ZZZZ     -77.2977
+ -----------------------------------------------------------------
+ Total job time:  105.64s(wall), 3155.58s(cpu) 
+ Sat Nov 23 17:50:01 2024
+
+======= MOLDEN-FORMATTED INPUT FILE FOLLOWS =======
+[Molden Format]
+[Atoms] (Angs)
+  N      1    7      2.35586287     -0.34958146      0.00000013
+  C      2    6      2.26504142      0.99313232      0.00000011
+  N      3    7      1.15236102      1.74199954     -0.00000032
+  C      4    6     -0.00000012      1.09138659      0.00000001
+  N      5    7     -0.00000002     -0.31636074     -0.00000008
+  C      6    6      1.21691990     -1.01311801     -0.00000044
+  N      7    7      1.19913812     -2.35005001      0.00000079
+  C      8    6      0.00000009     -2.91847242      0.00000231
+  C      9    6     -1.21692026     -1.01311855      0.00000048
+  N     10    7     -1.19913873     -2.35004960      0.00000158
+  N     11    7     -2.35586313     -0.34958096     -0.00000473
+  C     12    6     -2.26504142      0.99313205     -0.00001724
+  N     13    7     -1.15236064      1.74199968     -0.00000665
+  N     14    7      3.42836992      1.65901336      0.00000283
+  N     15    7     -3.42836927      1.65901402      0.00001114
+  H     16    1     -3.41746939      2.66890110      0.00002220
+  H     17    1     -4.29309865      1.13707969      0.00002479
+  H     18    1      4.29309885      1.13707833      0.00000419
+  H     19    1      3.41747096      2.66890049      0.00000295
+  H     20    1     -0.00000037     -4.01443832      0.00000179
+
+======= END OF MOLDEN-FORMATTED INPUT FILE =======
+
+
+        *************************************************************
+        *                                                           *
+        *  Thank you very much for using Q-Chem.  Have a nice day.  *
+        *                                                           *
+        *************************************************************
+
+

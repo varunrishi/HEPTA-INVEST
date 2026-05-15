@@ -1,0 +1,5 @@
+2
+eomee_ccsd-rhfref-triplets-1-1  0.80188  0.16252  0.57866  0.01313  0.04757
+eomee_ccsd-rhfref-singlets-1-1  0.78295  0.06365  0.65787  0.01239  0.04903
+eomee_ccsd-rhfref-triplets-1-2  0.80817  0.15889  0.55944  0.01627  0.07357
+eomee_ccsd-rhfref-singlets-1-2  0.78553  0.22192  0.47235  0.02517  0.06609

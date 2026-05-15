@@ -1,0 +1,47 @@
+/bin/bash: /opt/anaconda3/lib/libtinfo.so.6: no version information available (required by /bin/bash)
+/bin/bash: /opt/anaconda3/lib/libtinfo.so.6: no version information available (required by /bin/bash)
+You are running Q-Chem version: 5.4.2
+
+#
+# job setting
+#
+local host:  node007
+current dir: /home/vkrishi/projects/INVEST/2T-7N_disubstituents/qchem_tddft_camb3lyp/2T-7N-CF3-CN/S0
+input file:  test.inp
+output file: test.out
+nprocs     : 0
+nthreads   : 32
+#
+# qchem installation setting
+#
+QC:          /opt/qchem/5.4.2
+QCAUX:       /opt/qchem/5.4.2/qcaux
+QCPROG:      /opt/qchem/5.4.2/exe/qcprog.exe_s
+QCPROG_S:    /opt/qchem/5.4.2/exe/qcprog.exe_s
+PARALLEL:    -DSERIAL
+QCMPI:       mpich3
+#
+# qchem directory setting
+#
+qcrun:       NTO_all
+QCSCRATCH:   /scratch/vkrishi/757125
+QCLOCALSCR:  
+QCTMPDIR:    /scratch/vkrishi/757125
+QCFILEPREF:  /scratch/vkrishi/757125/NTO_all
+QCSAVEDIR:   /scratch/vkrishi/757125/NTO_all
+workdirs:    /scratch/vkrishi/757125/NTO_all
+workdir0:    /scratch/vkrishi/757125/NTO_all
+partmpdirs =  
+#
+# parallel setting
+#
+QCRSH:           ssh
+QCMPI:           mpich3
+QCMPIRUN:        mpirun
+QCMACHINEFILE:   /scratch/vkrishi/757125/NTO_all/hostfile
+
+#
+# env setting
+#
+exported envs:   QC QCAUX QCSCRATCH QCRUNNAME QCFILEPREF QCPROG QCPROG_S GUIFILE
+cp: cannot stat '/scratch/vkrishi/757125/NTO_all/NT*': No such file or directory

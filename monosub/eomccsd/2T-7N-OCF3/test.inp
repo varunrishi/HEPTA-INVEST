@@ -1,0 +1,20 @@
+$molecule
+ READ 2T-7N-OCF3.xyz 
+$end
+
+$rem
+   JOBTYPE    sp
+   METHOD     EOM-CCSD
+   basis      cc-pvdz
+   SYMMETRY FALSE
+   N_FROZEN_CORE   fc
+   EE_SINGLETS     [2]
+   EE_TRIPLETS     [2]
+   NTO_PAIRS       2
+   CC_TRANS_PROP true
+   STATE_ANALYSIS true
+   NTO_PAIRS 5
+   MOLDEN_FORMAT true
+   cc_eom_prop true
+   cc_eom_prop_te true
+$end

@@ -1,0 +1,1338 @@
+
+Running Job 1 of 1 test.inp
+qchem test.inp_555422.0 /scratch/vkrishi/757182/NTO_all/ 0
+/opt/qchem/5.4.2/exe/qcprog.exe_s test.inp_555422.0 /scratch/vkrishi/757182/NTO_all/
+                  Welcome to Q-Chem
+     A Quantum Leap Into The Future Of Chemistry
+
+
+ Q-Chem 5.4, Q-Chem, Inc., Pleasanton, CA (2021)
+
+ E. Epifanovsky,  A. T. B. Gilbert,  Xintian Feng,  Joonho Lee,  Yuezhi Mao,  
+ N. Mardirossian,  P. Pokhilko,  A. White,  M. Wormit,  M. P. Coons,  
+ A. L. Dempwolff,  Zhengting Gan,  D. Hait,  P. R. Horn,  L. D. Jacobson,  
+ I. Kaliman,  J. Kussmann,  A. W. Lange,  Ka Un Lao,  D. S. Levine,  Jie Liu,  
+ S. C. McKenzie,  A. F. Morrison,  K. Nanda,  F. Plasser,  D. R. Rehn,  
+ M. L. Vidal,  Zhi-Qiang You,  Ying Zhu,  B. Alam,  B. Albrecht,  
+ A. Aldossary,  E. Alguire,  J. H. Andersen,  D. Barton,  K. Begam,  A. Behn,  
+ Y. A. Bernard,  E. J. Berquist,  H. Burton,  A. Carreras,  K. Carter-Fenk,  
+ Romit Chakraborty,  A. D. Chien,  K. D. Closser,  V. Cofer-Shabica,  
+ S. Dasgupta,  Jia Deng,  M. de Wergifosse,  M. Diedenhofen,  Hainam Do,  
+ S. Ehlert,  Po-Tung Fang,  S. Fatehi,  Qingguo Feng,  T. Friedhoff,  
+ J. Gayvert,  Qinghui Ge,  G. Gidofalvi,  M. Goldey,  J. Gomes,  
+ C. Gonzalez-Espinoza,  S. Gulania,  A. Gunina,  M. W. D. Hanson-Heine,  
+ P. H. P. Harbach,  A. W. Hauser,  M. F. Herbst,  M. Hernandez Vera,  
+ M. Hodecker,  Z. C. Holden,  S. Houck,  Xunkun Huang,  Kerwin Hui,  
+ B. C. Huynh,  M. Ivanov,  Hyunjun Ji,  Hanjie Jiang,  B. Kaduk,  S. Kaehler,  
+ K. Khistyaev,  Jaehoon Kim,  P. Klunzinger,  Z. Koczor-Benda,  
+ Joong Hoon Koh,  D. Kosenkov,  L. Koulias,  T. Kowalczyk,  C. M. Krauter,  
+ K. Kue,  A. Kunitsa,  T. Kus,  A. Landau,  K. V. Lawler,  D. Lefrancois,  
+ S. Lehtola,  Rain Li,  Yi-Pei Li,  Jiashu Liang,  M. Liebenthal,  
+ Hung-Hsuan Lin,  You-Sheng Lin,  Fenglai Liu,  Kuan-Yu Liu,  
+ M. Loipersberger,  A. Luenser,  A. Manjanath,  P. Manohar,  E. Mansoor,  
+ S. F. Manzer,  Shan-Ping Mao,  A. V. Marenich,  T. Markovich,  S. Mason,  
+ S. A. Maurer,  P. F. McLaughlin,  M. F. S. J. Menger,  J.-M. Mewes,  
+ S. A. Mewes,  P. Morgante,  J. W. Mullinax,  K. J. Oosterbaan,  G. Paran,  
+ Alexander C. Paul,  Suranjan K. Paul,  F. Pavosevic,  Zheng Pei,  S. Prager,  
+ E. I. Proynov,  E. Ramos,  B. Rana,  A. E. Rask,  A. Rettig,  R. M. Richard,  
+ F. Rob,  E. Rossomme,  T. Scheele,  M. Scheurer,  M. Schneider,  
+ N. Sergueev,  S. M. Sharada,  W. Skomorowski,  D. W. Small,  C. J. Stein,  
+ Yu-Chuan Su,  E. J. Sundstrom,  Zhen Tao,  J. Thirman,  T. Tsuchimochi,  
+ N. M. Tubman,  S. P. Veccham,  O. Vydrov,  J. Wenzel,  J. Witte,  A. Yamada,  
+ Kun Yao,  S. Yeganeh,  S. R. Yost,  A. Zech,  Igor Ying Zhang,  Xing Zhang,  
+ Yu Zhang,  D. Zuev,  A. Aspuru-Guzik,  A. T. Bell,  N. A. Besley,  
+ K. B. Bravaya,  B. R. Brooks,  D. Casanova,  Jeng-Da Chai,  S. Coriani,  
+ C. J. Cramer,  A. E. DePrince, III,  R. A. DiStasio Jr.,  A. Dreuw,  
+ B. D. Dunietz,  T. R. Furlani,  W. A. Goddard III,  S. Grimme,  
+ S. Hammes-Schiffer,  T. Head-Gordon,  W. J. Hehre,  Chao-Ping Hsu,  
+ T.-C. Jagau,  Yousung Jung,  A. Klamt,  Jing Kong,  D. S. Lambrecht,  
+ WanZhen Liang,  N. J. Mayhall,  C. W. McCurdy,  J. B. Neaton,  T. Neudecker,  
+ C. Ochsenfeld,  J. A. Parkhill,  R. Peverati,  V. A. Rassolov,  Yihan Shao,  
+ L. V. Slipchenko,  R. P. Steele,  J. E. Subotnik,  A. J. W. Thom,  
+ A. Tkatchenko,  D. G. Truhlar,  T. Van Voorhis,  T. A. Wesolowski,  
+ K. B. Whaley,  H. L. Woodcock III,  P. M. Zimmerman,  S. Faraji,  
+ P. M. W. Gill,  M. Head-Gordon,  J. M. Herbert,  A. I. Krylov
+
+ Additional authors since Version 5.4.0: 
+ Chandrima Chakravarty,  L. Cunha,  R. Kang,  Yongbin Kim,  S. Kotaru,  
+ Shaozhi Li,  Xiangyuan Li,  F. Matz,  A. Molle,  V. Parravicini,  
+ Haisheng Ren,  Hengyuan Shen,  Yingli Su,  Hung-Yi Tsai,  C. Utku,  
+ Fang Wang,  Jeff Yang,  F. Zeller
+
+ Contributors to earlier versions of Q-Chem not listed above: 
+ R. D. Adamson,  B. Austin,  R. Baer,  J. Baker,  G. J. O. Beran,  
+ K. Brandhorst,  S. T. Brown,  E. F. C. Byrd,  Arup K. Chakraborty,  
+ G. K. L. Chan,  Chun-Min Chang,  Yunqing Chen,  C.-L. Cheng,  
+ Siu Hung Chien,  D. M. Chipman,  D. L. Crittenden,  H. Dachsel,  
+ R. J. Doerksen,  A. D. Dutoi,  R. G. Edgar,  J. Fosso-Tande,  
+ L. Fusti-Molnar,  D. Ghosh,  A. Ghysels,  A. Golubeva-Zadorozhnaya,  
+ J. Gonthier,  M. S. Gordon,  S. R. Gwaltney,  G. Hawkins,  J. E. Herr,  
+ A. Heyden,  S. Hirata,  E. G. Hohenstein,  G. Kedziora,  F. J. Keil,  
+ C. Kelley,  Jihan Kim,  R. A. King,  R. Z. Khaliullin,  P. P. Korambath,  
+ W. Kurlancheek,  A. Laurent,  A. M. Lee,  M. S. Lee,  S. V. Levchenko,  
+ Ching Yeh Lin,  D. Liotard,  E. Livshits,  R. C. Lochan,  I. Lotan,  
+ L. A. Martinez-Martinez,  P. E. Maslen,  N. Nair,  D. P. O'Neill,  
+ D. Neuhauser,  E. Neuscamman,  C. M. Oana,  R. Olivares-Amaya,  R. Olson,  
+ T. M. Perrine,  B. Peters,  P. A. Pieniazek,  A. Prociuk,  Y. M. Rhee,  
+ J. Ritchie,  M. A. Rohrdanz,  E. Rosta,  N. J. Russ,  H. F. Schaefer III,  
+ M. W. Schmidt,  N. E. Schultz,  S. Sharma,  N. Shenvi,  C. D. Sherrill,  
+ A. C. Simmonett,  A. Sodt,  T. Stein,  D. Stuck,  K. S. Thanthiriwatte,  
+ V. Vanovschi,  L. Vogt,  Tao Wang,  A. Warshel,  M. A. Watson,  
+ C. F. Williams,  Q. Wu,  X. Xu,  Jun Yang,  W. Zhang,  Yan Zhao
+
+   Please cite Q-Chem as follows:
+  "Software for the frontiers of quantum chemistry:
+   An overview of developments in the Q-Chem 5 package"
+   J. Chem. Phys. 155, 084801 (2021)
+   https://doi.org/10.1063/5.0055522 (open access)
+
+ Q-Chem 5.4.2 for Intel X86 EM64T Linux
+
+ Parts of Q-Chem use Armadillo 9.900.5 (Nocturnal Misbehaviour).
+ http://arma.sourceforge.net/
+
+ Q-Chem begins on Sun Nov 24 05:17:47 2024  
+
+ Host: 
+0
+
+     Scratch files written to /scratch/vkrishi/757182/NTO_all//
+ Dec1321 |scratch|qcdevops|jenkins|workspace|build_RNUM 8432   
+ Processing $rem in /opt/qchem/5.4.2/config/preferences:
+ Processing $rem in /home/vkrishi/.qchemrc:
+The previous job contains 0 fragments, simply inherited here
+
+ Checking the input file for inconsistencies... 	...done.
+
+--------------------------------------------------------------
+User input:
+--------------------------------------------------------------
+$molecule
+READ 2T-7N-NH2-NH2-CN.xyz
+$end
+
+$rem
+JOBTYPE    sp
+METHOD     EOM-CCSD
+basis      cc-pvdz
+SYMMETRY FALSE
+N_FROZEN_CORE   fc
+EE_SINGLETS     [2]
+EE_TRIPLETS     [2]
+NTO_PAIRS       2
+WFA_LEVEL= 3
+CC_TRANS_PROP true
+STATE_ANALYSIS true
+NTO_PAIRS 5
+MOLDEN_FORMAT true
+cc_eom_prop true
+cc_eom_prop_te true
+$end
+--------------------------------------------------------------
+ ----------------------------------------------------------------
+             Standard Nuclear Orientation (Angstroms)
+    I     Atom           X                Y                Z
+ ----------------------------------------------------------------
+    1      N      -0.1727590258    -2.3544460748     0.0002636186
+    2      C      -1.5196014480    -2.2657890837    -0.0003058627
+    3      N      -2.2656011658    -1.1525298830    -0.0000840710
+    4      C      -1.6162176316    -0.0000002237     0.0001411607
+    5      N      -0.2078773310    -0.0000000662    -0.0000626256
+    6      C       0.4853262890    -1.2184470838     0.0002481842
+    7      N       1.8254664969    -1.2009968699     0.0003344477
+    8      C       2.3848737733     0.0000000602    -0.0008557276
+    9      C       0.4853259634     1.2184472077    -0.0004881739
+   10      N       1.8254657967     1.2009974719    -0.0011961100
+   11      N      -0.1727601920     2.3544459756    -0.0004930990
+   12      C      -1.5196021894     2.2657886714     0.0002284679
+   13      N      -2.2656017107     1.1525292546     0.0004006661
+   14      N      -2.1798031256    -3.4291911449    -0.0000177304
+   15      N      -2.1798029168     3.4291912552     0.0004058278
+   16      H      -3.1901017548     3.4226051988     0.0013020088
+   17      H      -1.6546575463     4.2924535809     0.0006495645
+   18      H      -1.6546595858    -4.2924545433    -0.0001750965
+   19      H      -3.1901023056    -3.4226030064    -0.0004043970
+   20      C       3.8428626110     0.0000002711     0.0001382754
+   21      N       4.9978041722     0.0000000606     0.0010190723
+ ----------------------------------------------------------------
+ Molecular Point Group                 C1    NOp =  1
+ Largest Abelian Subgroup              C1    NOp =  1
+ Nuclear Repulsion Energy =        1131.88570513 hartrees
+ There are       58 alpha and       58 beta electrons
+ Requested basis set is cc-pVDZ
+ There are 114 shells and 258 basis functions
+ Total memory of 8000 MB is distributed as follows: 
+   MEM_STATIC is set to 192 MB
+   QALLOC/CCMAN JOB total memory use is  7808 MB
+ Warning: actual memory use might exceed 8000 MB
+
+ Total QAlloc Memory Limit   8000 MB
+ Mega-Array Size       188 MB
+ MEM_STATIC part       192 MB
+ A cutoff of  1.0D-14 yielded   5465 shell pairs
+ There are     28453 function pairs (     32281 Cartesian)
+ Smallest overlap matrix eigenvalue = 1.25E-03
+
+ Scale SEOQF with 1.000000e-01/1.000000e-01/1.000000e+00
+
+ Standard Electronic Orientation quadrupole field applied
+ Nucleus-field energy     =     0.0000000499 hartrees
+ Guess from superposition of atomic densities
+ Warning:  Energy on first SCF cycle will be non-variational
+ SAD guess density has 116.000000 electrons
+
+ -----------------------------------------------------------------------
+  General SCF calculation program by
+  Eric Jon Sundstrom, Paul Horn, Yuezhi Mao, Dmitri Zuev, Alec White,
+  David Stuck, Shaama M.S., Shane Yost, Joonho Lee, David Small,
+  Daniel Levine, Susi Lehtola, Hugh Burton, Evgeny Epifanovsky,
+  Bang C. Huynh
+ -----------------------------------------------------------------------
+ Hartree-Fock
+ using 32 threads for integral computing
+ -------------------------------------------------------
+ OpenMP Integral computing Module                
+ Release: version 1.0, May 2013, Q-Chem Inc. Pittsburgh 
+ -------------------------------------------------------
+ A restricted SCF calculation will be
+ performed using DIIS
+ SCF converges when DIIS error is below 1.0e-08
+ ---------------------------------------
+  Cycle       Energy         DIIS error
+ ---------------------------------------
+    1    -819.2317762699      5.87e-02  
+    2    -811.6612883599      6.54e-03  
+    3    -811.8834959350      4.36e-03  
+    4    -812.0170357509      9.15e-04  
+    5    -812.0245405793      3.75e-04  
+    6    -812.0256609175      8.01e-05  
+    7    -812.0257387582      4.04e-05  
+    8    -812.0257610079      1.28e-05  
+    9    -812.0257646112      4.98e-06  
+   10    -812.0257654546      2.49e-06  
+   11    -812.0257656722      1.25e-06  
+   12    -812.0257657537      5.03e-07  
+   13    -812.0257657658      2.03e-07  
+   14    -812.0257657671      8.24e-08  
+   15    -812.0257657674      2.38e-08  
+   16    -812.0257657674      8.83e-09  Convergence criterion met
+ ---------------------------------------
+ SCF time:   CPU 314.96s  wall 9.00s 
+ SCF   energy in the final basis set =     -812.0257657674
+ Total energy in the final basis set =     -812.0257657674
+
+
+ ------------------------------------------------------------------------------
+
+   CCMAN2: suite of methods based on coupled cluster
+           and equation of motion theories.
+
+   Components:
+   * libvmm-1.3-trunk
+     by Evgeny Epifanovsky, Ilya Kaliman.
+   * libtensor-2.5-trunk
+     by Evgeny Epifanovsky, Michael Wormit, Dmitry Zuev, Sam Manzer, 
+        Ilya Kaliman.
+   * libcc-2.5-trunk
+     by Evgeny Epifanovsky, Arik Landau, Tomasz Kus, Kirill Khistyaev, 
+        Dmitry Zuev, Prashant Manohar, Xintian Feng, Anna Krylov, 
+        Matthew Goldey, Alec White, Thomas Jagau, Kaushik Nanda, 
+        Anastasia Gunina, Alexander Kunitsa, Joonho Lee.
+
+   CCMAN original authors:
+   Anna I. Krylov, C. David Sherrill, Steven R. Gwaltney,
+   Edward F. C. Byrd (2000)
+   Sergey V. Levchenko, Lyudmila V. Slipchenko, Tao Wang,
+   Ana-Maria C. Cristian (2003)
+   Piotr A. Pieniazek, C. Melania Oana, Evgeny Epifanovsky (2007)
+   Prashant Manohar (2009)
+
+ ------------------------------------------------------------------------------
+
+
+ Allocating and initializing 7808MB of RAM...
+ Calculation will run on 32 cores.
+
+ 
+ Alpha MOs, Restricted
+ -- Occupied --                  
+-15.698 -15.619 -15.619 -15.601 -15.590 -15.590 -15.581 -15.581
+  1 A     2 A     3 A     4 A     5 A     6 A     7 A     8 A                  
+-15.577 -15.577 -11.422 -11.422 -11.419 -11.405 -11.405 -11.401
+  9 A    10 A    11 A    12 A    13 A    14 A    15 A    16 A                  
+-11.294  -1.454  -1.367  -1.360  -1.301  -1.277  -1.260  -1.229
+ 17 A    18 A    19 A    20 A    21 A    22 A    23 A    24 A                  
+ -1.207  -1.204  -1.180  -1.009  -0.958  -0.957  -0.862  -0.832
+ 25 A    26 A    27 A    28 A    29 A    30 A    31 A    32 A                  
+ -0.831  -0.829  -0.771  -0.756  -0.716  -0.715  -0.683  -0.670
+ 33 A    34 A    35 A    36 A    37 A    38 A    39 A    40 A                  
+ -0.665  -0.620  -0.612  -0.577  -0.555  -0.543  -0.533  -0.530
+ 41 A    42 A    43 A    44 A    45 A    46 A    47 A    48 A                  
+ -0.516  -0.511  -0.487  -0.456  -0.452  -0.446  -0.443  -0.416
+ 49 A    50 A    51 A    52 A    53 A    54 A    55 A    56 A                  
+ -0.399  -0.352
+ 57 A    58 A                                                                  
+ -- Virtual --                   
+  0.035   0.093   0.100   0.173   0.174   0.200   0.205   0.223
+ 59 A    60 A    61 A    62 A    63 A    64 A    65 A    66 A                  
+  0.226   0.256   0.309   0.311   0.334   0.348   0.367   0.377
+ 67 A    68 A    69 A    70 A    71 A    72 A    73 A    74 A                  
+  0.382   0.392   0.393   0.471   0.484   0.484   0.493   0.508
+ 75 A    76 A    77 A    78 A    79 A    80 A    81 A    82 A                  
+  0.519   0.522   0.541   0.564   0.575   0.590   0.614   0.636
+ 83 A    84 A    85 A    86 A    87 A    88 A    89 A    90 A                  
+  0.642   0.642   0.652   0.660   0.694   0.695   0.700   0.704
+ 91 A    92 A    93 A    94 A    95 A    96 A    97 A    98 A                  
+  0.721   0.727   0.739   0.758   0.768   0.769   0.774   0.781
+ 99 A   100 A   101 A   102 A   103 A   104 A   105 A   106 A                  
+  0.818   0.835   0.843   0.877   0.886   0.888   0.934   0.941
+107 A   108 A   109 A   110 A   111 A   112 A   113 A   114 A                  
+  0.981   0.988   0.990   0.995   0.998   1.020   1.027   1.033
+115 A   116 A   117 A   118 A   119 A   120 A   121 A   122 A                  
+  1.049   1.052   1.061   1.067   1.070   1.093   1.101   1.102
+123 A   124 A   125 A   126 A   127 A   128 A   129 A   130 A                  
+  1.121   1.128   1.131   1.160   1.173   1.183   1.209   1.224
+131 A   132 A   133 A   134 A   135 A   136 A   137 A   138 A                  
+  1.229   1.234   1.248   1.249   1.256   1.268   1.286   1.290
+139 A   140 A   141 A   142 A   143 A   144 A   145 A   146 A                  
+  1.295   1.298   1.306   1.327   1.333   1.336   1.359   1.363
+147 A   148 A   149 A   150 A   151 A   152 A   153 A   154 A                  
+  1.392   1.399   1.402   1.432   1.449   1.466   1.500   1.511
+155 A   156 A   157 A   158 A   159 A   160 A   161 A   162 A                  
+  1.519   1.543   1.544   1.575   1.603   1.698   1.713   1.723
+163 A   164 A   165 A   166 A   167 A   168 A   169 A   170 A                  
+  1.736   1.736   1.745   1.749   1.783   1.784   1.877   1.880
+171 A   172 A   173 A   174 A   175 A   176 A   177 A   178 A                  
+  1.888   1.892   1.903   1.903   1.909   1.952   1.954   1.965
+179 A   180 A   181 A   182 A   183 A   184 A   185 A   186 A                  
+  1.966   1.976   2.036   2.041   2.049   2.051   2.142   2.154
+187 A   188 A   189 A   190 A   191 A   192 A   193 A   194 A                  
+  2.160   2.189   2.202   2.241   2.248   2.252   2.252   2.296
+195 A   196 A   197 A   198 A   199 A   200 A   201 A   202 A                  
+  2.308   2.323   2.327   2.346   2.367   2.376   2.386   2.388
+203 A   204 A   205 A   206 A   207 A   208 A   209 A   210 A                  
+  2.413   2.417   2.455   2.477   2.508   2.531   2.531   2.545
+211 A   212 A   213 A   214 A   215 A   216 A   217 A   218 A                  
+  2.547   2.553   2.621   2.639   2.712   2.746   2.766   2.777
+219 A   220 A   221 A   222 A   223 A   224 A   225 A   226 A                  
+  2.786   2.816   2.824   2.837   2.851   2.857   2.869   2.896
+227 A   228 A   229 A   230 A   231 A   232 A   233 A   234 A                  
+  2.899   2.919   2.928   2.963   2.984   3.008   3.015   3.026
+235 A   236 A   237 A   238 A   239 A   240 A   241 A   242 A                  
+  3.069   3.069   3.092   3.112   3.162   3.252   3.292   3.306
+243 A   244 A   245 A   246 A   247 A   248 A   249 A   250 A                  
+  3.332   3.334   3.469   3.653   3.692   3.737   3.763   3.770
+251 A   252 A   253 A   254 A   255 A   256 A   257 A   258 A                  
+ 
+ Beta MOs, Restricted
+ -- Occupied --                  
+-15.698 -15.619 -15.619 -15.601 -15.590 -15.590 -15.581 -15.581
+  1 A     2 A     3 A     4 A     5 A     6 A     7 A     8 A                  
+-15.577 -15.577 -11.422 -11.422 -11.419 -11.405 -11.405 -11.401
+  9 A    10 A    11 A    12 A    13 A    14 A    15 A    16 A                  
+-11.294  -1.454  -1.367  -1.360  -1.301  -1.277  -1.260  -1.229
+ 17 A    18 A    19 A    20 A    21 A    22 A    23 A    24 A                  
+ -1.207  -1.204  -1.180  -1.009  -0.958  -0.957  -0.862  -0.832
+ 25 A    26 A    27 A    28 A    29 A    30 A    31 A    32 A                  
+ -0.831  -0.829  -0.771  -0.756  -0.716  -0.715  -0.683  -0.670
+ 33 A    34 A    35 A    36 A    37 A    38 A    39 A    40 A                  
+ -0.665  -0.620  -0.612  -0.577  -0.555  -0.543  -0.533  -0.530
+ 41 A    42 A    43 A    44 A    45 A    46 A    47 A    48 A                  
+ -0.516  -0.511  -0.487  -0.456  -0.452  -0.446  -0.443  -0.416
+ 49 A    50 A    51 A    52 A    53 A    54 A    55 A    56 A                  
+ -0.399  -0.352
+ 57 A    58 A                                                                  
+ -- Virtual --                   
+  0.035   0.093   0.100   0.173   0.174   0.200   0.205   0.223
+ 59 A    60 A    61 A    62 A    63 A    64 A    65 A    66 A                  
+  0.226   0.256   0.309   0.311   0.334   0.348   0.367   0.377
+ 67 A    68 A    69 A    70 A    71 A    72 A    73 A    74 A                  
+  0.382   0.392   0.393   0.471   0.484   0.484   0.493   0.508
+ 75 A    76 A    77 A    78 A    79 A    80 A    81 A    82 A                  
+  0.519   0.522   0.541   0.564   0.575   0.590   0.614   0.636
+ 83 A    84 A    85 A    86 A    87 A    88 A    89 A    90 A                  
+  0.642   0.642   0.652   0.660   0.694   0.695   0.700   0.704
+ 91 A    92 A    93 A    94 A    95 A    96 A    97 A    98 A                  
+  0.721   0.727   0.739   0.758   0.768   0.769   0.774   0.781
+ 99 A   100 A   101 A   102 A   103 A   104 A   105 A   106 A                  
+  0.818   0.835   0.843   0.877   0.886   0.888   0.934   0.941
+107 A   108 A   109 A   110 A   111 A   112 A   113 A   114 A                  
+  0.981   0.988   0.990   0.995   0.998   1.020   1.027   1.033
+115 A   116 A   117 A   118 A   119 A   120 A   121 A   122 A                  
+  1.049   1.052   1.061   1.067   1.070   1.093   1.101   1.102
+123 A   124 A   125 A   126 A   127 A   128 A   129 A   130 A                  
+  1.121   1.128   1.131   1.160   1.173   1.183   1.209   1.224
+131 A   132 A   133 A   134 A   135 A   136 A   137 A   138 A                  
+  1.229   1.234   1.248   1.249   1.256   1.268   1.286   1.290
+139 A   140 A   141 A   142 A   143 A   144 A   145 A   146 A                  
+  1.295   1.298   1.306   1.327   1.333   1.336   1.359   1.363
+147 A   148 A   149 A   150 A   151 A   152 A   153 A   154 A                  
+  1.392   1.399   1.402   1.432   1.449   1.466   1.500   1.511
+155 A   156 A   157 A   158 A   159 A   160 A   161 A   162 A                  
+  1.519   1.543   1.544   1.575   1.603   1.698   1.713   1.723
+163 A   164 A   165 A   166 A   167 A   168 A   169 A   170 A                  
+  1.736   1.736   1.745   1.749   1.783   1.784   1.877   1.880
+171 A   172 A   173 A   174 A   175 A   176 A   177 A   178 A                  
+  1.888   1.892   1.903   1.903   1.909   1.952   1.954   1.965
+179 A   180 A   181 A   182 A   183 A   184 A   185 A   186 A                  
+  1.966   1.976   2.036   2.041   2.049   2.051   2.142   2.154
+187 A   188 A   189 A   190 A   191 A   192 A   193 A   194 A                  
+  2.160   2.189   2.202   2.241   2.248   2.252   2.252   2.296
+195 A   196 A   197 A   198 A   199 A   200 A   201 A   202 A                  
+  2.308   2.323   2.327   2.346   2.367   2.376   2.386   2.388
+203 A   204 A   205 A   206 A   207 A   208 A   209 A   210 A                  
+  2.413   2.417   2.455   2.477   2.508   2.531   2.531   2.545
+211 A   212 A   213 A   214 A   215 A   216 A   217 A   218 A                  
+  2.547   2.553   2.621   2.639   2.712   2.746   2.766   2.777
+219 A   220 A   221 A   222 A   223 A   224 A   225 A   226 A                  
+  2.786   2.816   2.824   2.837   2.851   2.857   2.869   2.896
+227 A   228 A   229 A   230 A   231 A   232 A   233 A   234 A                  
+  2.899   2.919   2.928   2.963   2.984   3.008   3.015   3.026
+235 A   236 A   237 A   238 A   239 A   240 A   241 A   242 A                  
+  3.069   3.069   3.092   3.112   3.162   3.252   3.292   3.306
+243 A   244 A   245 A   246 A   247 A   248 A   249 A   250 A                  
+  3.332   3.334   3.469   3.653   3.692   3.737   3.763   3.770
+251 A   252 A   253 A   254 A   255 A   256 A   257 A   258 A                  
+
+ Occupation and symmetry of molecular orbitals
+
+ Point group: C1 (1 irreducible representation).
+
+                           A     All 
+ -------------------------------------
+ All molecular orbitals:
+  - Alpha                  258   258 
+  - Beta                   258   258 
+ -------------------------------------
+ Alpha orbitals:
+  - Frozen occupied        17    17  
+  - Active occupied        41    41  
+  - Active virtual         200   200 
+  - Frozen virtual         0     0   
+ -------------------------------------
+ Beta orbitals:
+  - Frozen occupied        17    17  
+  - Active occupied        41    41  
+  - Active virtual         200   200 
+  - Frozen virtual         0     0   
+ -------------------------------------
+
+ Import integrals:   CPU 0.00 s  wall 0.00 s
+
+ Import integrals:   CPU 718.78 s  wall 170.08 s
+
+ MP2 amplitudes:   CPU 15.41 s  wall 11.86 s
+
+Running a double precision version
+           CCSD T amplitudes will be solved using DIIS.
+
+           Start     Size      MaxIter   EConv     TConv     
+           3         7         100       1.00e-06  1.00e-04  
+ ------------------------------------------------------------------------------
+           Energy (a.u.)   Ediff      Tdiff       Comment
+ ------------------------------------------------------------------------------
+          -814.45799042                           
+     1    -814.39719524   6.08e-02   1.46e+00     Step took 09.36.
+     2    -814.48227897   8.51e-02   2.07e-01     
+     3    -814.47568956   6.59e-03   8.20e-02     
+     4    -814.48442015   8.73e-03   3.35e-02     Switched to DIIS steps.
+     5    -814.48786065   3.44e-03   1.87e-02     
+     6    -814.48830792   4.47e-04   6.08e-03     
+     7    -814.48834406   3.61e-05   2.47e-03     
+     8    -814.48834334   7.20e-07   9.86e-04     
+     9    -814.48834799   4.65e-06   3.48e-04     
+    10    -814.48834834   3.45e-07   1.17e-04     
+    11    -814.48835069   2.36e-06   7.40e-05     
+    12    -814.48835036   3.36e-07   2.48e-05     
+ ------------------------------------------------------------------------------
+          -814.48835036                           CCSD T converged.
+
+End of double precision
+ SCF energy                 = -812.02576577
+ MP2 energy                 = -814.45799042
+ CCSD correlation energy    =   -2.46258459
+ CCSD total energy          = -814.48835036
+
+ CCSD  T1^2 = 0.0589  T2^2 = 0.8494  Leading amplitudes:
+
+ Amplitude    Orbitals with energies
+  0.0661       49 (A) A                  ->    61 (A) A                   
+              -0.5156                          0.1001                     
+  0.0661       49 (A) B                  ->    61 (A) B                   
+              -0.5156                          0.1001                     
+  0.0480       45 (A) A                  ->    59 (A) A                   
+              -0.5554                          0.0349                     
+  0.0480       45 (A) B                  ->    59 (A) B                   
+              -0.5554                          0.0349                     
+
+ Amplitude    Orbitals with energies
+ -0.0873       51 (A) A      51 (A) B    ->    65 (A) A      65 (A) B     
+              -0.4865       -0.4865            0.2054        0.2054       
+  0.0873       51 (A) A      51 (A) B    ->    65 (A) B      65 (A) A     
+              -0.4865       -0.4865            0.2054        0.2054       
+  0.0873       51 (A) B      51 (A) A    ->    65 (A) A      65 (A) B     
+              -0.4865       -0.4865            0.2054        0.2054       
+ -0.0873       51 (A) B      51 (A) A    ->    65 (A) B      65 (A) A     
+              -0.4865       -0.4865            0.2054        0.2054       
+
+ Computing CCSD intermediates for later calculations in double precision
+ Finished.
+
+Running a double precision version
+           CCSD Lambda amplitudes will be solved using DIIS.
+           Start     Size      MaxIter   EConv     LConv     
+           3         7         100       1.00e-06  1.00e-04  
+ ------------------------------------------------------------------------------
+            Enorm      Ldiff       Comment
+ ------------------------------------------------------------------------------
+     1     9.65e-02   6.72e-02     
+     2     2.65e-02   7.80e-03     
+     3     1.16e-02   2.28e-03     
+     4     6.13e-03   1.68e-03     Switched to DIIS steps.
+     5     2.10e-03   1.00e-03     
+     6     9.88e-04   3.30e-04     
+     7     3.90e-04   1.08e-04     
+     8     1.60e-04   2.04e-05     
+     9     7.34e-05   2.34e-06     
+    10     3.57e-05   2.01e-06     
+    11     1.65e-05   9.26e-07     
+    12     7.31e-06   5.12e-07     
+    13     3.31e-06   3.05e-08     
+    14     1.57e-06   1.16e-07     
+    15     7.37e-07   7.33e-08     
+ ------------------------------------------------------------------------------
+                                   CCSD Lambda converged.
+
+ CCSD calculation:   CPU 29241.43 s  wall 19090.27 s
+
+        Solving for EOMEE-CCSD A singlet states.
+
+Running a double precision version
+        EOMEE-CCSD/MP2 right amplitudes will be solved using Davidson.
+        Amplitudes will be solved using standard  algorithm.
+     Hard-coded thresholds: 
+     LinDepThresh=1.00e-15  NormThresh=1.00e-06  ReorthogonThresh=1.00e-02
+
+      Roots     MaxVec    MaxIter   Precond   Conv      Shift    
+      2         120       60        1         1.00e-05  0.00e+00  
+ ------------------------------------------------------------------------------
+      Iter ConvRoots NVecs ResNorm Current eigenvalues (eV)
+ ------------------------------------------------------------------------------
+      0    0      2     3.79e-01   9.6993   12.0205   
+      1    0      4     9.27e-02   5.2402   7.1698   
+      2    0      6     8.68e-03   3.8584   5.7269   
+      3    0      8     1.79e-03   3.6761   5.5838   
+      4    0      10    1.10e-03   3.6270   5.5573   
+      5    0      12    5.92e-04   3.5792   5.5325   
+      6    0      14    3.78e-04   3.5516   5.5123   
+      7    0      16    7.10e-04   3.5432   5.4823   
+      8    0      18    1.53e-03   3.5420   5.3911   
+      9    0      20    9.03e-04   3.5408   5.3073   
+      10   1      22    3.74e-04   3.5405*  5.2610   
+      11   1      23    1.72e-04   3.5406*  5.2408   
+      12   1      24    8.87e-05   3.5406*  5.2335   
+      13   1      25    4.03e-05   3.5406*  5.2296   
+      14   1      26    1.91e-05   3.5406*  5.2275   
+      15   1      27    9.40e-06   3.5406*  5.2267   
+      16   2      28    4.21e-06   3.5406*  5.2265*  
+
+     Davidson procedure converged
+
+ EOMEE transition 1/A
+ Total energy = -814.35823518 a.u.  Excitation energy = 3.5406 eV.
+ R0^2 = 0.0000  R1^2 = 0.8950  R2^2 = 0.1050  Res^2 = 2.97e-07
+ Conv-d = yes
+
+ Amplitude    Transitions between orbitals
+  0.6081       58 (A) A                  ->    59 (A) A                   
+  0.6081       58 (A) B                  ->    59 (A) B                   
+  0.2022       58 (A) A                  ->    60 (A) A                   
+  0.2022       58 (A) B                  ->    60 (A) B                   
+  0.1011       57 (A) A                  ->    60 (A) A                   
+  0.1011       57 (A) B                  ->    60 (A) B                   
+
+              Summary of significant orbitals:
+
+               Number  Type             Irrep      Energy
+               57      Occ  Alpha      57 (A)     -0.3991
+               58      Occ  Alpha      58 (A)     -0.3522
+               57      Occ  Beta       57 (A)     -0.3991
+               58      Occ  Beta       58 (A)     -0.3522
+               59      Vir  Alpha      59 (A)      0.0349
+               60      Vir  Alpha      60 (A)      0.0931
+               59      Vir  Beta       59 (A)      0.0349
+               60      Vir  Beta       60 (A)      0.0931
+
+
+ EOMEE transition 2/A
+ Total energy = -814.29628052 a.u.  Excitation energy = 5.2265 eV.
+ R0^2 = 0.0000  R1^2 = 0.8941  R2^2 = 0.1059  Res^2 = 8.13e-06
+ Conv-d = yes
+
+ Amplitude    Transitions between orbitals
+ -0.5804       58 (A) A                  ->    60 (A) A                   
+ -0.5804       58 (A) B                  ->    60 (A) B                   
+  0.2033       58 (A) A                  ->    59 (A) A                   
+  0.2033       58 (A) B                  ->    59 (A) B                   
+ -0.1334       56 (A) A                  ->    61 (A) A                   
+ -0.1334       56 (A) B                  ->    61 (A) B                   
+ -0.1254       57 (A) A                  ->    60 (A) A                   
+ -0.1254       57 (A) B                  ->    60 (A) B                   
+ -0.1116       57 (A) A                  ->    59 (A) A                   
+ -0.1116       57 (A) B                  ->    59 (A) B                   
+
+              Summary of significant orbitals:
+
+               Number  Type             Irrep      Energy
+               56      Occ  Alpha      56 (A)     -0.4160
+               57      Occ  Alpha      57 (A)     -0.3991
+               58      Occ  Alpha      58 (A)     -0.3522
+               56      Occ  Beta       56 (A)     -0.4160
+               57      Occ  Beta       57 (A)     -0.3991
+               58      Occ  Beta       58 (A)     -0.3522
+               59      Vir  Alpha      59 (A)      0.0349
+               60      Vir  Alpha      60 (A)      0.0931
+               61      Vir  Alpha      61 (A)      0.1001
+               59      Vir  Beta       59 (A)      0.0349
+               60      Vir  Beta       60 (A)      0.0931
+               61      Vir  Beta       61 (A)      0.1001
+
+
+Running a double precision version
+      EOM-CCSD/MP2 left amplitudes will be solved using Davidson.
+        Amplitudes will be solved using MOM  algorithm.
+     Hard-coded thresholds: 
+     LinDepThresh=1.00e-15  NormThresh=1.00e-06  ReorthogonThresh=1.00e-02
+
+      Roots     MaxVec    MaxIter   Precond   Conv      Shift    
+      2         120       60        1         1.00e-05  0.00e+00  
+ ------------------------------------------------------------------------------
+      Iter ConvRoots NVecs ResNorm Current eigenvalues (eV)
+ ------------------------------------------------------------------------------
+      0    0      2     1.46e-02   3.5406   5.2265   
+      1    0      4     2.34e-03   3.5406   5.2262   
+      2    0      6     1.20e-04   3.5406   5.2261   
+      3    0      8     1.58e-05   3.5406   5.2261   
+      4    2      10    5.10e-06   3.5406*  5.2261*  
+
+     Davidson procedure converged
+
+ EOMEE-CCSD transition 1/A
+S^2 calculation will be performed in  double precision
+ EOMEE-CCSD transition 2/A
+S^2 calculation will be performed in  double precision
+ Excited state properties for  EOMEE-CCSD transition 1/A
+ Dipole moment (a.u.): 3.525924 (X -3.525924, Y 0.000000, Z -0.000266)
+ R-squared (a.u.): 3699.714907 (XX 2073.535031, YY 1556.314569, ZZ 69.865307)
+ Gauge origin (a.u.): (0.000000, 0.000000, 0.000000)
+ Angular momentum (a.u.) against gauge origin: 
+ (X 0.000258i, Y 0.000289i, Z 0.000000i)
+ Traces of the OPDMs: Tr(AA) 58.000000, Tr(BB) 58.000000
+ <S^2> = 0.000000
+
+State OPDM analysis using libwa module will be excecuted
+ Created directory /scratch/vkrishi/757182/NTO_all/plots
+ NOs
+   Occupation of frontier NOs:
+      0.0114   0.0163   0.0371   0.0522   0.9074   1.0940   1.9433   1.9590   1.9840   1.9869
+   Number of electrons: 116.000000
+   Number of unpaired electrons: n_u =  2.20775, n_u,nl =  2.00469
+   NO participation ratio (PR_NO):  2.945705
+ 
+ Mulliken Population Analysis
+ Atom      Charge (e)
+ --------------------
+  1 N       -0.204885
+  2 C        0.203491
+  3 N       -0.227401
+  4 C        0.359984
+  5 N       -0.468947
+  6 C        0.337168
+  7 N       -0.174230
+  8 C        0.066182
+  9 C        0.337169
+ 10 N       -0.174230
+ 11 N       -0.204885
+ 12 C        0.203491
+ 13 N       -0.227401
+ 14 N       -0.133013
+ 15 N       -0.133013
+ 16 H        0.134096
+ 17 H        0.136212
+ 18 H        0.136212
+ 19 H        0.134096
+ 20 C       -0.018516
+ 21 N       -0.081581
+ --------------------
+ Sum:       -0.000000
+ 
+ Multipole moment analysis of the density matrix
+   Molecular charge:                      -0.000000
+   Number of electrons:                   116.000000
+     Center of electronic charge [Ang]: [  0.016085,  -0.000000,   0.000001]
+   Total nuclear charge:                  116.000000
+     Center of nuclear charge [Ang]:    [ -0.000000,   0.000000,  -0.000000]
+   Dipole moment [D]:                     8.962004
+     Cartesian components [D]:          [ -8.962004,   0.000000,  -0.000677]
+   RMS size of the density [Ang]:         2.988477
+     Cartesian components [Ang]:        [  2.237261,   1.938299,   0.410679]
+ 
+
+ Excited state properties for  EOMEE-CCSD transition 2/A
+ Dipole moment (a.u.): 2.670955 (X -2.670955, Y 0.000001, Z -0.000430)
+ R-squared (a.u.): 3698.310072 (XX 2070.817378, YY 1557.636431, ZZ 69.856263)
+ Gauge origin (a.u.): (0.000000, 0.000000, 0.000000)
+ Angular momentum (a.u.) against gauge origin: 
+ (X 0.000217i, Y 0.000249i, Z 0.000000i)
+ Traces of the OPDMs: Tr(AA) 58.000000, Tr(BB) 58.000000
+ <S^2> = 0.000000
+
+State OPDM analysis using libwa module will be excecuted
+ NOs
+   Occupation of frontier NOs:
+      0.0166   0.0192   0.0657   0.0706   0.8382   1.1631   1.9295   1.9311   1.9766   1.9852
+   Number of electrons: 116.000000
+   Number of unpaired electrons: n_u =  2.20954, n_u,nl =  1.97503
+   NO participation ratio (PR_NO):  3.428395
+ 
+ Mulliken Population Analysis
+ Atom      Charge (e)
+ --------------------
+  1 N       -0.263574
+  2 C        0.205825
+  3 N       -0.229782
+  4 C        0.261169
+  5 N       -0.381873
+  6 C        0.365140
+  7 N       -0.191801
+  8 C        0.131681
+  9 C        0.365140
+ 10 N       -0.191801
+ 11 N       -0.263574
+ 12 C        0.205826
+ 13 N       -0.229782
+ 14 N       -0.122415
+ 15 N       -0.122415
+ 16 H        0.133589
+ 17 H        0.134618
+ 18 H        0.134618
+ 19 H        0.133589
+ 20 C       -0.010012
+ 21 N       -0.064166
+ --------------------
+ Sum:       -0.000000
+ 
+ Multipole moment analysis of the density matrix
+   Molecular charge:                      -0.000000
+   Number of electrons:                   116.000000
+     Center of electronic charge [Ang]: [  0.012185,  -0.000000,   0.000002]
+   Total nuclear charge:                  116.000000
+     Center of nuclear charge [Ang]:    [ -0.000000,   0.000000,  -0.000000]
+   Dipole moment [D]:                     6.788889
+     Cartesian components [D]:          [ -6.788889,   0.000001,  -0.001094]
+   RMS size of the density [Ang]:         2.987928
+     Cartesian components [Ang]:        [  2.235819,   1.939122,   0.410653]
+ 
+
+        Solving for EOMEE-CCSD A triplet states.
+
+Running a double precision version
+        EOMEE-CCSD/MP2 right amplitudes will be solved using Davidson.
+        Amplitudes will be solved using standard  algorithm.
+     Hard-coded thresholds: 
+     LinDepThresh=1.00e-15  NormThresh=1.00e-06  ReorthogonThresh=1.00e-02
+
+      Roots     MaxVec    MaxIter   Precond   Conv      Shift    
+      2         120       60        1         1.00e-05  0.00e+00  
+ ------------------------------------------------------------------------------
+      Iter ConvRoots NVecs ResNorm Current eigenvalues (eV)
+ ------------------------------------------------------------------------------
+      0    0      2     3.71e-01   8.7095   11.6216   
+      1    0      4     8.56e-02   4.5812   6.8009   
+      2    0      6     8.16e-03   3.4774   5.3247   
+      3    0      8     1.92e-03   3.3719   5.1036   
+      4    0      10    1.44e-03   3.3575   5.0073   
+      5    0      12    7.11e-04   3.3509   4.9203   
+      6    0      14    3.19e-04   3.3460   4.8776   
+      7    0      16    2.95e-04   3.3444   4.8575   
+      8    0      18    5.92e-04   3.3443   4.8289   
+      9    1      20    1.89e-03   3.3438*  4.7456   
+      10   1      21    1.65e-03   3.3435*  4.6103   
+      11   1      22    8.62e-04   3.3435*  4.5025   
+      12   1      23    3.70e-04   3.3436*  4.4732   
+      13   1      24    1.64e-04   3.3435*  4.4507   
+      14   1      25    1.05e-04   3.3435*  4.4425   
+      15   1      26    4.20e-05   3.3435*  4.4369   
+      16   1      27    1.28e-05   3.3435*  4.4355   
+      17   2      28    3.68e-06   3.3435*  4.4348*  
+
+     Davidson procedure converged
+
+ EOMEE transition 1/A
+ Total energy = -814.36547869 a.u.  Excitation energy = 3.3435 eV.
+ R0^2 = 0.0000  R1^2 = 0.9152  R2^2 = 0.0848  Res^2 = 9.80e-07
+ Conv-d = yes
+
+ Amplitude    Transitions between orbitals
+ -0.6480       58 (A) A                  ->    59 (A) A                   
+  0.6480       58 (A) B                  ->    59 (A) B                   
+  0.1186       57 (A) A                  ->    59 (A) A                   
+ -0.1186       57 (A) B                  ->    59 (A) B                   
+
+              Summary of significant orbitals:
+
+               Number  Type             Irrep      Energy
+               57      Occ  Alpha      57 (A)     -0.3991
+               58      Occ  Alpha      58 (A)     -0.3522
+               57      Occ  Beta       57 (A)     -0.3991
+               58      Occ  Beta       58 (A)     -0.3522
+               59      Vir  Alpha      59 (A)      0.0349
+               59      Vir  Beta       59 (A)      0.0349
+
+
+ EOMEE transition 2/A
+ Total energy = -814.32537323 a.u.  Excitation energy = 4.4348 eV.
+ R0^2 = 0.0000  R1^2 = 0.9151  R2^2 = 0.0849  Res^2 = 6.38e-06
+ Conv-d = yes
+
+ Amplitude    Transitions between orbitals
+  0.6002       58 (A) A                  ->    60 (A) A                   
+ -0.6002       58 (A) B                  ->    60 (A) B                   
+  0.2604       57 (A) A                  ->    60 (A) A                   
+ -0.2604       57 (A) B                  ->    60 (A) B                   
+
+              Summary of significant orbitals:
+
+               Number  Type             Irrep      Energy
+               57      Occ  Alpha      57 (A)     -0.3991
+               58      Occ  Alpha      58 (A)     -0.3522
+               57      Occ  Beta       57 (A)     -0.3991
+               58      Occ  Beta       58 (A)     -0.3522
+               60      Vir  Alpha      60 (A)      0.0931
+               60      Vir  Beta       60 (A)      0.0931
+
+
+Running a double precision version
+      EOM-CCSD/MP2 left amplitudes will be solved using Davidson.
+        Amplitudes will be solved using MOM  algorithm.
+     Hard-coded thresholds: 
+     LinDepThresh=1.00e-15  NormThresh=1.00e-06  ReorthogonThresh=1.00e-02
+
+      Roots     MaxVec    MaxIter   Precond   Conv      Shift    
+      2         120       60        1         1.00e-05  0.00e+00  
+ ------------------------------------------------------------------------------
+      Iter ConvRoots NVecs ResNorm Current eigenvalues (eV)
+ ------------------------------------------------------------------------------
+      0    0      2     1.33e-02   3.3435   4.4348   
+      1    0      4     2.14e-03   3.3435   4.4349   
+      2    0      6     1.28e-04   3.3434   4.4348   
+      3    0      8     1.60e-05   3.3434   4.4348   
+      4    2      10    5.00e-06   3.3434*  4.4348*  
+
+     Davidson procedure converged
+
+ EOMEE-CCSD transition 1/A
+S^2 calculation will be performed in  double precision
+ EOMEE-CCSD transition 2/A
+S^2 calculation will be performed in  double precision
+ Excited state properties for  EOMEE-CCSD transition 1/A
+ Dipole moment (a.u.): 4.339996 (X -4.339996, Y -0.000001, Z -0.000164)
+ R-squared (a.u.): 3700.428214 (XX 2077.291550, YY 1553.198812, ZZ 69.937852)
+ Gauge origin (a.u.): (0.000000, 0.000000, 0.000000)
+ Angular momentum (a.u.) against gauge origin: 
+ (X 0.000270i, Y 0.000337i, Z 0.000000i)
+ Traces of the OPDMs: Tr(AA) 58.000000, Tr(BB) 58.000000
+ <S^2> = 2.000000
+
+State OPDM analysis using libwa module will be excecuted
+ NOs
+   Occupation of frontier NOs:
+      0.0068   0.0082   0.0226   0.0254   0.9455   1.0567   1.9730   1.9735   1.9832   1.9909
+   Number of electrons: 116.000000
+   Number of unpaired electrons: n_u =  2.17159, n_u,nl =  2.00116
+   NO participation ratio (PR_NO):  2.638659
+ 
+ Mulliken Population Analysis
+ Atom      Charge (e)
+ --------------------
+  1 N       -0.217193
+  2 C        0.240903
+  3 N       -0.259648
+  4 C        0.382336
+  5 N       -0.440669
+  6 C        0.335711
+  7 N       -0.159693
+  8 C       -0.010751
+  9 C        0.335711
+ 10 N       -0.159693
+ 11 N       -0.217193
+ 12 C        0.240903
+ 13 N       -0.259648
+ 14 N       -0.116461
+ 15 N       -0.116461
+ 16 H        0.138049
+ 17 H        0.140364
+ 18 H        0.140364
+ 19 H        0.138049
+ 20 C       -0.033443
+ 21 N       -0.101538
+ --------------------
+ Sum:       -0.000000
+ 
+ Multipole moment analysis of the density matrix
+   Molecular charge:                      -0.000000
+   Number of electrons:                   116.000000
+     Center of electronic charge [Ang]: [  0.019799,   0.000000,   0.000001]
+   Total nuclear charge:                  116.000000
+     Center of nuclear charge [Ang]:    [ -0.000000,   0.000000,  -0.000000]
+   Dipole moment [D]:                     11.031169
+     Cartesian components [D]:          [-11.031169,  -0.000003,  -0.000416]
+   RMS size of the density [Ang]:         2.988743
+     Cartesian components [Ang]:        [  2.239257,   1.936358,   0.410893]
+ 
+
+ Excited state properties for  EOMEE-CCSD transition 2/A
+ Dipole moment (a.u.): 2.617014 (X -2.617014, Y 0.000006, Z -0.000341)
+ R-squared (a.u.): 3696.582516 (XX 2068.121957, YY 1558.576116, ZZ 69.884443)
+ Gauge origin (a.u.): (0.000000, 0.000000, 0.000000)
+ Angular momentum (a.u.) against gauge origin: 
+ (X 0.000206i, Y 0.000210i, Z 0.000000i)
+ Traces of the OPDMs: Tr(AA) 58.000000, Tr(BB) 58.000000
+ <S^2> = 2.000000
+
+State OPDM analysis using libwa module will be excecuted
+ NOs
+   Occupation of frontier NOs:
+      0.0133   0.0162   0.0189   0.0195   0.9467   1.0559   1.9745   1.9759   1.9819   1.9936
+   Number of electrons: 116.000000
+   Number of unpaired electrons: n_u =  2.17143, n_u,nl =  2.00049
+   NO participation ratio (PR_NO):  2.633197
+ 
+ Mulliken Population Analysis
+ Atom      Charge (e)
+ --------------------
+  1 N       -0.258998
+  2 C        0.185933
+  3 N       -0.171406
+  4 C        0.194887
+  5 N       -0.420559
+  6 C        0.387715
+  7 N       -0.222104
+  8 C        0.155192
+  9 C        0.387715
+ 10 N       -0.222104
+ 11 N       -0.258999
+ 12 C        0.185935
+ 13 N       -0.171406
+ 14 N       -0.127453
+ 15 N       -0.127453
+ 16 H        0.131907
+ 17 H        0.134295
+ 18 H        0.134295
+ 19 H        0.131907
+ 20 C        0.003655
+ 21 N       -0.052953
+ --------------------
+ Sum:       -0.000000
+ 
+ Multipole moment analysis of the density matrix
+   Molecular charge:                      -0.000000
+   Number of electrons:                   116.000000
+     Center of electronic charge [Ang]: [  0.011938,  -0.000000,   0.000002]
+   Total nuclear charge:                  116.000000
+     Center of nuclear charge [Ang]:    [ -0.000000,   0.000000,  -0.000000]
+   Dipole moment [D]:                     6.651785
+     Cartesian components [D]:          [ -6.651785,   0.000014,  -0.000868]
+   RMS size of the density [Ang]:         2.987231
+     Cartesian components [Ang]:        [  2.234364,   1.939707,   0.410736]
+ 
+
+ EOMEE-CCSD calculation:   CPU 75962.35 s  wall 67701.12 s
+
+
+ Start computing the transition properties
+
+ ------------------------------------------------------------------------------
+ State A: ccsd: 0/A
+ State B: eomee_ccsd/rhfref/singlets: 1/A
+ Energy GAP = 0.130115 a.u. = 3.540616 eV
+ Transition dipole moment (a.u.):
+   A->B: 0.577277 (X 0.000000, Y 0.577277, Z -0.000146)
+   B->A: 0.638353 (X 0.000000, Y 0.638353, Z -0.000163)
+ Oscillator strength (a.u.): 0.031966
+ Transition angular momentum against gauge origin (a.u.):
+   A->B:  (X -0.000391i, Y -0.000493i, Z -2.597545i)
+   B->A:  (X 0.000414i, Y 0.000528i, Z 2.736947i)
+
+ Electronic circular dichroism (ECD):
+ Transition dipole moment/angular momentum:
+   A->B->A:  (X 0.000000, Y 0.000620, Z -0.000824)
+   Rotatory strength, length gauge (a.u.): -0.000051
+   Rotatory strength, length gauge (1.0e-40 cgs): -0.024045
+ Transition linear momentum/angular momentum:
+   A->B->A:  (X 0.000000, Y -0.000036, Z 0.000003)
+   Rotatory strength, velocity gauge (a.u.): 0.000064
+   Rotatory strength, velocity gauge (1.0e-40 cgs): 0.030033
+
+ Norm of one-particle transition density matrix:
+   A->B: 0.882280;   B->A: 0.940714
+   ||gamma^AB||*||gamma^BA||: 0.829974
+
+State analysis of transition OPDM (A->B) using libwa module will be excecuted
+ NTOs
+   Leading SVs and energies [a.u.]:
+        0.7299   0.0281   0.0145   0.0009   0.0008   0.0007   0.0006   0.0004   0.0003   0.0003
+ E(h)  -0.3523  -0.4147  -0.4610  -0.5511  -0.4857  -0.4784   0.1150   0.1152  -0.5849  -0.5289 |  -0.3561
+ E(e)   0.0434   0.0948   0.1132   0.2782   0.2368   0.5894  -0.4504  -0.4260   0.5112   0.4624 |   0.0474
+ 
+   Sum of SVs (Omega):               0.778419
+   Participation ratio (PR_NTO):     1.135327
+   Entanglement entropy (S_HE):      0.633974
+   Nr of entangled states (Z_HE):    1.551834
+   Renormalized S_HE/Z_HE:  0.453056 /  1.368937
+   SV-weighted gap [eV]:            10.977486
+ 
+ CT numbers (Mulliken)
+   omega =     0.7784
+   <Phe> =     0.0262
+ 
+ Exciton analysis of the transition density matrix
+   Trans. dipole moment [D]:             0.733645
+     Cartesian components [D]:         [ -0.000001,   0.733645,  -0.000186]
+   <r_h> [Ang]:                        [  0.067738,   0.000001,  -0.000239]
+   <r_e> [Ang]:                        [  0.406317,  -0.000001,  -0.000311]
+   |<r_e - r_h>| [Ang]:                  0.338580
+   Hole size [Ang]:                      2.503967
+     Cartesian components [Ang]:       [  1.702435,   1.709767,   0.669523]
+   Electron size [Ang]:                  2.595542
+     Cartesian components [Ang]:       [  1.917737,   1.600714,   0.704866]
+   RMS electron-hole separation [Ang]:   3.296520
+     Cartesian components [Ang]:       [  2.307141,   2.147378,   0.965873]
+   Covariance(r_h, r_e) [Ang^2]:         1.127140
+   Correlation coefficient:              0.173429
+   Center-of-mass size [Ang]:            1.953264
+     Cartesian components [Ang]:       [  1.409232,   1.260947,   0.489204]
+
+ ------------------------------------------------------------------------------
+ State A: ccsd: 0/A
+ State B: eomee_ccsd/rhfref/singlets: 2/A
+ Energy GAP = 0.192070 a.u. = 5.226489 eV
+ Transition dipole moment (a.u.):
+   A->B: 1.689573 (X -0.000001, Y 1.689573, Z -0.000101)
+   B->A: 1.850403 (X -0.000001, Y 1.850403, Z -0.000105)
+ Oscillator strength (a.u.): 0.400324
+ Transition angular momentum against gauge origin (a.u.):
+   A->B:  (X -0.000132i, Y -0.000235i, Z 0.852933i)
+   B->A:  (X 0.000138i, Y 0.000240i, Z -0.880764i)
+
+ Electronic circular dichroism (ECD):
+ Transition dipole moment/angular momentum:
+   A->B->A:  (X 0.000000, Y 0.000840, Z 0.000179)
+   Rotatory strength, length gauge (a.u.): 0.000255
+   Rotatory strength, length gauge (1.0e-40 cgs): 0.120150
+ Transition linear momentum/angular momentum:
+   A->B->A:  (X 0.000000, Y -0.000109, Z 0.000001)
+   Rotatory strength, velocity gauge (a.u.): 0.000141
+   Rotatory strength, velocity gauge (1.0e-40 cgs): 0.066472
+
+ Norm of one-particle transition density matrix:
+   A->B: 0.885653;   B->A: 0.939516
+   ||gamma^AB||*||gamma^BA||: 0.832085
+
+State analysis of transition OPDM (A->B) using libwa module will be excecuted
+ NTOs
+   Leading SVs and energies [a.u.]:
+        0.6776   0.0469   0.0405   0.0042   0.0028   0.0019   0.0018   0.0014   0.0009   0.0007
+ E(h)  -0.3532  -0.4526  -0.4070  -0.4886  -0.5486  -0.4816  -0.4953  -0.5095   0.1130  -0.7346 |  -0.3627
+ E(e)   0.0883   0.1060   0.0487   0.2744   0.4238   0.4608   0.4879   0.4855  -0.4980   0.6138 |   0.0914
+ 
+   Sum of SVs (Omega):               0.784381
+   Participation ratio (PR_NTO):     1.328641
+   Entanglement entropy (S_HE):      0.964830
+   Nr of entangled states (Z_HE):    1.951834
+   Renormalized S_HE/Z_HE:  0.879679 /  1.839966
+   SV-weighted gap [eV]:            12.355842
+ 
+ CT numbers (Mulliken)
+   omega =     0.7844
+   <Phe> =    -0.0105
+ 
+ Exciton analysis of the transition density matrix
+   Trans. dipole moment [D]:             2.147232
+     Cartesian components [D]:         [ -0.000001,   2.147232,  -0.000129]
+   <r_h> [Ang]:                        [ -0.390281,   0.000001,  -0.000162]
+   <r_e> [Ang]:                        [ -0.642208,  -0.000002,  -0.000061]
+   |<r_e - r_h>| [Ang]:                  0.251926
+   Hole size [Ang]:                      2.521330
+     Cartesian components [Ang]:       [  1.735068,   1.703567,   0.666713]
+   Electron size [Ang]:                  2.542483
+     Cartesian components [Ang]:       [  1.725874,   1.732722,   0.695164]
+   RMS electron-hole separation [Ang]:   3.304000
+     Cartesian components [Ang]:       [  2.117919,   2.348555,   0.956623]
+   Covariance(r_h, r_e) [Ang^2]:         0.984188
+   Correlation coefficient:              0.153529
+   Center-of-mass size [Ang]:            1.922869
+     Cartesian components [Ang]:       [  1.374417,   1.254315,   0.484869]
+
+ ------------------------------------------------------------------------------
+ State A: ccsd: 0/A
+ State B: eomee_ccsd/rhfref/triplets: 1/A
+ Energy GAP = 0.122872 a.u. = 3.343510 eV
+ Transition dipole moment (a.u.):
+   A->B: 0.000000 (X 0.000000, Y 0.000000, Z 0.000000)
+   B->A: 0.000000 (X 0.000000, Y 0.000000, Z 0.000000)
+ Oscillator strength (a.u.): 0.000000
+ Transition angular momentum against gauge origin (a.u.):
+   A->B:  (X 0.000000i, Y 0.000000i, Z 0.000000i)
+   B->A:  (X 0.000000i, Y 0.000000i, Z 0.000000i)
+
+ Electronic circular dichroism (ECD):
+ Transition dipole moment/angular momentum:
+   A->B->A:  (X 0.000000, Y 0.000000, Z 0.000000)
+   Rotatory strength, length gauge (a.u.): 0.000000
+   Rotatory strength, length gauge (1.0e-40 cgs): 0.000000
+ Transition linear momentum/angular momentum:
+   A->B->A:  (X 0.000000, Y 0.000000, Z 0.000000)
+   Rotatory strength, velocity gauge (a.u.): -0.000000
+   Rotatory strength, velocity gauge (1.0e-40 cgs): -0.000000
+
+ Norm of one-particle transition density matrix:
+   A->B: 0.892988;   B->A: 0.952333
+   ||gamma^AB||*||gamma^BA||: 0.850422
+
+State analysis of transition OPDM (A->B) using libwa module will be excecuted
+ NTOs
+   Leading SVs and energies [a.u.]:
+        0.7757   0.0084   0.0082   0.0014   0.0009   0.0004   0.0004   0.0004   0.0003   0.0002
+ E(h)  -0.3544  -0.4534  -0.4586   0.1502  -0.5061  -0.4713  -0.3915   0.2755   0.1737  -1.0345 |  -0.3550
+ E(e)   0.0391   0.1345   0.2470  -0.3072   0.4139   0.3496   0.7052  -0.4854  -0.0884   0.6467 |   0.0424
+ 
+   Sum of SVs (Omega):               0.797427
+   Participation ratio (PR_NTO):     1.056582
+   Entanglement entropy (S_HE):      0.457531
+   Nr of entangled states (Z_HE):    1.373190
+   Renormalized S_HE/Z_HE:  0.247184 /  1.186889
+   SV-weighted gap [eV]:            10.813265
+ 
+ CT numbers (Mulliken)
+   omega =     0.7974
+   <Phe> =     0.0649
+ 
+ Exciton analysis of the transition density matrix
+   Trans. dipole moment [D]:             3.050209
+     Cartesian components [D]:         [  0.000001,  -3.050209,   0.000702]
+   <r_h> [Ang]:                        [  0.444229,   0.000001,  -0.000313]
+   <r_e> [Ang]:                        [  1.197399,  -0.000001,  -0.000472]
+   |<r_e - r_h>| [Ang]:                  0.753170
+   Hole size [Ang]:                      2.430419
+     Cartesian components [Ang]:       [  1.590004,   1.712464,   0.668050]
+   Electron size [Ang]:                  2.341371
+     Cartesian components [Ang]:       [  1.802838,   1.316532,   0.706071]
+   RMS electron-hole separation [Ang]:   3.262057
+     Cartesian components [Ang]:       [  2.366319,   2.027173,   0.965466]
+   Covariance(r_h, r_e) [Ang^2]:         0.657600
+   Correlation coefficient:              0.115561
+   Center-of-mass size [Ang]:            1.782144
+     Cartesian components [Ang]:       [  1.277153,   1.142601,   0.489267]
+
+ ------------------------------------------------------------------------------
+ State A: ccsd: 0/A
+ State B: eomee_ccsd/rhfref/triplets: 2/A
+ Energy GAP = 0.162977 a.u. = 4.434836 eV
+ Transition dipole moment (a.u.):
+   A->B: 0.000000 (X 0.000000, Y 0.000000, Z 0.000000)
+   B->A: 0.000000 (X 0.000000, Y 0.000000, Z 0.000000)
+ Oscillator strength (a.u.): 0.000000
+ Transition angular momentum against gauge origin (a.u.):
+   A->B:  (X 0.000000i, Y 0.000000i, Z 0.000000i)
+   B->A:  (X 0.000000i, Y 0.000000i, Z 0.000000i)
+
+ Electronic circular dichroism (ECD):
+ Transition dipole moment/angular momentum:
+   A->B->A:  (X 0.000000, Y 0.000000, Z 0.000000)
+   Rotatory strength, length gauge (a.u.): 0.000000
+   Rotatory strength, length gauge (1.0e-40 cgs): 0.000000
+ Transition linear momentum/angular momentum:
+   A->B->A:  (X 0.000000, Y 0.000000, Z 0.000000)
+   Rotatory strength, velocity gauge (a.u.): -0.000000
+   Rotatory strength, velocity gauge (1.0e-40 cgs): -0.000000
+
+ Norm of one-particle transition density matrix:
+   A->B: 0.898673;   B->A: 0.951439
+   ||gamma^AB||*||gamma^BA||: 0.855033
+
+State analysis of transition OPDM (A->B) using libwa module will be excecuted
+ NTOs
+   Leading SVs and energies [a.u.]:
+        0.7869   0.0067   0.0063   0.0030   0.0014   0.0012   0.0003   0.0003   0.0002   0.0002
+ E(h)  -0.3608  -0.4424  -0.4114  -0.4684  -0.5611   0.1780  -0.3731   0.3611  -0.9175   0.2594 |  -0.3612
+ E(e)   0.0938   0.2033   0.1323   0.2529   0.3051  -0.3610   0.7512  -0.4191   0.5861  -0.0753 |   0.0956
+ 
+   Sum of SVs (Omega):               0.807613
+   Participation ratio (PR_NTO):     1.053302
+   Entanglement entropy (S_HE):      0.445099
+   Nr of entangled states (Z_HE):    1.361407
+   Renormalized S_HE/Z_HE:  0.242865 /  1.183340
+   SV-weighted gap [eV]:            12.431438
+ 
+ CT numbers (Mulliken)
+   omega =     0.8076
+   <Phe> =     0.0560
+ 
+ Exciton analysis of the transition density matrix
+   Trans. dipole moment [D]:             3.634137
+     Cartesian components [D]:         [  0.000011,  -3.634137,  -0.000104]
+   <r_h> [Ang]:                        [ -1.169875,   0.000001,  -0.000008]
+   <r_e> [Ang]:                        [ -1.412002,  -0.000005,   0.000048]
+   |<r_e - r_h>| [Ang]:                  0.242127
+   Hole size [Ang]:                      2.415675
+     Cartesian components [Ang]:       [  1.546296,   1.731174,   0.668946]
+   Electron size [Ang]:                  2.171095
+     Cartesian components [Ang]:       [  0.900508,   1.849202,   0.695119]
+   RMS electron-hole separation [Ang]:   3.112166
+     Cartesian components [Ang]:       [  1.768378,   2.375161,   0.957615]
+   Covariance(r_h, r_e) [Ang^2]:         0.461095
+   Correlation coefficient:              0.087917
+   Center-of-mass size [Ang]:            1.693468
+     Cartesian components [Ang]:       [  0.913148,   1.340861,   0.485884]
+
+
+ All requested transition properties have been computed
+
+ Transition Properties:   CPU 654.61 s  wall 162.48 s
+
+ Total ccman2 time:   CPU 106775.01 s  wall 87146.25 s
+
+ 
+ --------------------------------------------------------------
+ 
+                    Orbital Energies (a.u.)
+ --------------------------------------------------------------
+ 
+ Alpha MOs
+ -- Occupied --
+-15.6981 -15.6186 -15.6186 -15.6014 -15.5899 -15.5898 -15.5808 -15.5808
+-15.5767 -15.5767 -11.4222 -11.4222 -11.4193 -11.4046 -11.4046 -11.4013
+-11.2944  -1.4543  -1.3674  -1.3596  -1.3007  -1.2774  -1.2596  -1.2290
+ -1.2069  -1.2044  -1.1796  -1.0095  -0.9578  -0.9567  -0.8618  -0.8319
+ -0.8307  -0.8286  -0.7712  -0.7556  -0.7165  -0.7150  -0.6827  -0.6697
+ -0.6646  -0.6198  -0.6124  -0.5771  -0.5554  -0.5434  -0.5330  -0.5302
+ -0.5156  -0.5108  -0.4865  -0.4558  -0.4517  -0.4462  -0.4429  -0.4160
+ -0.3991  -0.3522
+ -- Virtual --
+  0.0349   0.0931   0.1001   0.1734   0.1736   0.1999   0.2054   0.2232
+  0.2263   0.2564   0.3089   0.3107   0.3337   0.3483   0.3675   0.3770
+  0.3819   0.3921   0.3928   0.4707   0.4835   0.4837   0.4927   0.5077
+  0.5188   0.5223   0.5412   0.5638   0.5753   0.5901   0.6136   0.6356
+  0.6419   0.6423   0.6520   0.6599   0.6936   0.6945   0.7003   0.7042
+  0.7206   0.7272   0.7389   0.7579   0.7681   0.7689   0.7735   0.7806
+  0.8184   0.8346   0.8430   0.8770   0.8855   0.8879   0.9336   0.9410
+  0.9812   0.9879   0.9900   0.9953   0.9977   1.0195   1.0272   1.0333
+  1.0495   1.0522   1.0611   1.0672   1.0695   1.0930   1.1011   1.1018
+  1.1208   1.1277   1.1314   1.1600   1.1727   1.1832   1.2094   1.2241
+  1.2294   1.2344   1.2478   1.2487   1.2563   1.2677   1.2859   1.2903
+  1.2949   1.2976   1.3060   1.3269   1.3326   1.3361   1.3588   1.3627
+  1.3920   1.3993   1.4018   1.4317   1.4487   1.4657   1.5002   1.5109
+  1.5187   1.5426   1.5438   1.5754   1.6031   1.6982   1.7134   1.7226
+  1.7357   1.7364   1.7453   1.7487   1.7831   1.7842   1.8765   1.8804
+  1.8884   1.8916   1.9030   1.9031   1.9085   1.9516   1.9535   1.9647
+  1.9657   1.9757   2.0363   2.0413   2.0485   2.0515   2.1424   2.1535
+  2.1596   2.1888   2.2022   2.2413   2.2479   2.2518   2.2523   2.2965
+  2.3075   2.3233   2.3269   2.3463   2.3670   2.3759   2.3863   2.3881
+  2.4128   2.4175   2.4555   2.4770   2.5084   2.5305   2.5312   2.5447
+  2.5467   2.5530   2.6214   2.6392   2.7119   2.7463   2.7664   2.7771
+  2.7858   2.8160   2.8238   2.8374   2.8513   2.8569   2.8692   2.8962
+  2.8994   2.9189   2.9283   2.9627   2.9836   3.0082   3.0153   3.0258
+  3.0689   3.0690   3.0923   3.1123   3.1616   3.2521   3.2921   3.3061
+  3.3324   3.3338   3.4694   3.6529   3.6920   3.7373   3.7625   3.7704
+ --------------------------------------------------------------
+ 
+          Ground-State Mulliken Net Atomic Charges
+
+     Atom                 Charge (a.u.)
+  ----------------------------------------
+      1 N                    -0.435429
+      2 C                     0.445976
+      3 N                    -0.442922
+      4 C                     0.599673
+      5 N                    -0.580829
+      6 C                     0.611312
+      7 N                    -0.408099
+      8 C                     0.318048
+      9 C                     0.611312
+     10 N                    -0.408099
+     11 N                    -0.435429
+     12 C                     0.445976
+     13 N                    -0.442922
+     14 N                    -0.205002
+     15 N                    -0.205002
+     16 H                     0.150170
+     17 H                     0.151810
+     18 H                     0.151810
+     19 H                     0.150171
+     20 C                     0.065409
+     21 N                    -0.137932
+  ----------------------------------------
+  Sum of atomic charges =     0.000000
+
+ -----------------------------------------------------------------
+                    Cartesian Multipole Moments
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                -0.0000
+    Dipole Moment (Debye)
+         X      -7.5653      Y      -0.0000      Z      -0.0009
+       Tot       7.5653
+    Quadrupole Moments (Debye-Ang)
+        XX    -117.9255     XY       0.0000     YY     -74.3055
+        XZ      -0.0113     YZ       0.0214     ZZ     -94.1439
+    Octopole Moments (Debye-Ang^2)
+       XXX    -176.4242    XXY      -0.0000    XYY    -113.4704
+       YYY      -0.0001    XXZ      -0.0399    XYZ      -0.0249
+       YYZ       0.0257    XZZ      -1.0739    YZZ      -0.0000
+       ZZZ       0.0004
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX   -3534.0454   XXXY       0.0001   XXYY    -592.5102
+      XYYY       0.0002   YYYY   -1368.6544   XXXZ      -0.2846
+      XXYZ       0.1274   XYYZ      -0.0453   YYYZ       0.2479
+      XXZZ    -486.8874   XYZZ      -0.0000   YYZZ    -370.7923
+      XZZZ      -0.0016   YZZZ       0.0120   ZZZZ     -86.1018
+ -----------------------------------------------------------------
+ Total job time:  87163.07s(wall), 107113.63s(cpu) 
+ Mon Nov 25 05:30:30 2024
+
+======= MOLDEN-FORMATTED INPUT FILE FOLLOWS =======
+[Molden Format]
+[Atoms] (Angs)
+  N      1    7     -0.17275903     -2.35444607      0.00026362
+  C      2    6     -1.51960145     -2.26578908     -0.00030586
+  N      3    7     -2.26560117     -1.15252988     -0.00008407
+  C      4    6     -1.61621763     -0.00000022      0.00014116
+  N      5    7     -0.20787733     -0.00000007     -0.00006263
+  C      6    6      0.48532629     -1.21844708      0.00024818
+  N      7    7      1.82546650     -1.20099687      0.00033445
+  C      8    6      2.38487377      0.00000006     -0.00085573
+  C      9    6      0.48532596      1.21844721     -0.00048817
+  N     10    7      1.82546580      1.20099747     -0.00119611
+  N     11    7     -0.17276019      2.35444598     -0.00049310
+  C     12    6     -1.51960219      2.26578867      0.00022847
+  N     13    7     -2.26560171      1.15252925      0.00040067
+  N     14    7     -2.17980313     -3.42919114     -0.00001773
+  N     15    7     -2.17980292      3.42919126      0.00040583
+  H     16    1     -3.19010175      3.42260520      0.00130201
+  H     17    1     -1.65465755      4.29245358      0.00064956
+  H     18    1     -1.65465959     -4.29245454     -0.00017510
+  H     19    1     -3.19010231     -3.42260301     -0.00040440
+  C     20    6      3.84286261      0.00000027      0.00013828
+  N     21    7      4.99780417      0.00000006      0.00101907
+
+======= END OF MOLDEN-FORMATTED INPUT FILE =======
+
+
+        *************************************************************
+        *                                                           *
+        *  Thank you very much for using Q-Chem.  Have a nice day.  *
+        *                                                           *
+        *************************************************************
+
+
