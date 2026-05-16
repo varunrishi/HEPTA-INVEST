@@ -66,26 +66,24 @@ HEPTA-INVEST/
 │   ├── HEPTA-INVEST15.csv        # 15-molecule EOM-CCSD benchmark
 │   ├── HEPTA-INVEST44.csv        # 44-molecule full dataset (EOM-CCSD, Table S1)
 │   ├── jz5c00827_si_001.pdf      # Published Supporting Information (source of truth)
-│   └── data_dictionary.md        # Column definitions and units
+│   ├── data_dictionary.md        # Column definitions and units
+│   └── raw_data/
+│       ├── monosub/              # Monosubstituted heptazines (15 molecules)
+│       │   ├── eomccsd/          # EOM-CCSD: Q-Chem outputs, THEODORE analysis
+│       │   └── tddft/            # TDDFT-CAM-B3LYP: Q-Chem outputs, LibWFA analysis
+│       ├── disub/                # Disubstituted heptazines (13 molecules)
+│       │   ├── eomccsd/
+│       │   └── tddft/
+│       └── trisub/               # Trisubstituted heptazines (16 molecules)
+│           ├── eomccsd/
+│           └── tddft/
 │
-├── scripts/
-│   ├── extract_si_table.py       # Parses Table S1 from SI PDF → canonical CSVs
-│   ├── build_dataset.py          # Extracts extended descriptors from raw Q-Chem files
-│   ├── intramolecularCT.ipynb    # Main analysis and figure notebook
-│   ├── extract_EE.py             # Parse excitation energies from Q-Chem TDDFT output
-│   └── extract_charges_delta.py  # Parse Mulliken charge deltas from Q-Chem output
-│
-├── monosub/                      # Monosubstituted heptazines (15 molecules)
-│   ├── eomccsd/                  # EOM-CCSD: Q-Chem outputs, THEODORE analysis
-│   └── tddft/                    # TDDFT-CAM-B3LYP: Q-Chem outputs, LibWFA analysis
-│
-├── disub/                        # Disubstituted heptazines (13 molecules)
-│   ├── eomccsd/
-│   └── tddft/
-│
-└── trisub/                       # Trisubstituted heptazines (16 molecules)
-    ├── eomccsd/
-    └── tddft/
+└── scripts/
+    ├── extract_si_table.py       # Parses Table S1 from SI PDF → canonical CSVs
+    ├── build_dataset.py          # Extracts extended descriptors from raw Q-Chem files
+    ├── intramolecularCT.ipynb    # Main analysis and figure notebook
+    ├── extract_EE.py             # Parse excitation energies from Q-Chem TDDFT output
+    └── extract_charges_delta.py  # Parse Mulliken charge deltas from Q-Chem output
 ```
 
 Each molecule directory contains:

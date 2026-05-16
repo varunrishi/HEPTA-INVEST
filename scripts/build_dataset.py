@@ -221,7 +221,7 @@ def sub_type_label(n_subs: int) -> str:
 
 def collect_eomccsd(sub_dir: str) -> list[dict]:
     """Collect EOM-CCSD records from monosub/disub/trisub eomccsd directories."""
-    base = REPO_ROOT / sub_dir / "eomccsd"
+    base = REPO_ROOT / "data" / "raw_data" / sub_dir / "eomccsd"
     records = []
     for mol_dir in sorted(base.iterdir()):
         if not mol_dir.is_dir():
@@ -270,7 +270,7 @@ def collect_eomccsd(sub_dir: str) -> list[dict]:
 
 def collect_tddft(sub_dir: str) -> list[dict]:
     """Collect TDDFT records from monosub/disub/trisub tddft directories."""
-    base = REPO_ROOT / sub_dir / "tddft"
+    base = REPO_ROOT / "data" / "raw_data" / sub_dir / "tddft"
     records = []
     for mol_dir in sorted(base.iterdir()):
         if not mol_dir.is_dir():
