@@ -6,6 +6,7 @@
 Dataset and analysis code from:
 
 > **Quantifying Design Principles for Light-Emitting Materials with Inverted Singlet–Triplet Energy Gaps**
+>
 > Varun Rishi, Ali Abou Taka, Hrant P. Hratchian, Laura M. McCaslin
 > *Journal of Physical Chemistry Letters*, 2025, DOI: 10.1021/acs.jpclett.5c00827
 
